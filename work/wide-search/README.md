@@ -12,7 +12,7 @@
 
 - `title_rules.md`, `abstract_rules.md`: written before screening began.
 - `kept_records.csv`: the 2,747 kept records. `priority` 1 means "must be read in full", 2 useful, 3 only to be listed.
-- `all_records.csv`: all 16,070 records with what happened to each. `abstract_code` gives the reason letter from `abstract_rules.md`. No abstracts are stored; the near misses for checkpoint 4 come from here.
+- `all_records.csv`: all 16,070 records with what happened to each. `abstract_code` gives the reason letter from `abstract_rules.md`. No abstracts are stored here (they are in the private dataset, see `work/README.md`); the near misses for checkpoint 4 come from here.
 - `scripts/`: the code that was run.
 
 Years 2024 to 2026. Screening was done by a smaller Claude model, and the second reader was one too.

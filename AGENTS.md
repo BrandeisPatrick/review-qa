@@ -36,7 +36,7 @@ Reading, searching, taking notes and correcting mistakes need no yes, within wha
 Two fresh reviewers check it. They get the question and the work, not your opinion. Fix what is valid, say why you rejected the rest, and let them look again.
 
 ## Privacy
-This repository is public. Keep out: passwords and keys, the owner's personal details, answers and ratings, their other projects, private notes, and the report until the owner agrees to publish it.
+This repository is public. Keep out: passwords and keys, the owner's personal details, answers and ratings, their other projects, private notes, reviewers' notes, and the report until the owner agrees to publish it. There is one repository per project; private files go to the private Hugging Face dataset named in `HANDOFF.md`, which stays private.
 
 ## Layout
 Every research repository of the owner has the same layout, shown in the skill. No folders inside `plan/`, `checkpoints/`, `log/` or `paper/`. Old drafts are deleted, not kept beside the current page; the git history has them.
