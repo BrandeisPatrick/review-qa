@@ -20,7 +20,7 @@ The owner's research skill, `.claude/skills/research/SKILL.md`, says how a proje
 - Pushing to `main`, opening or merging a pull request.
 - Contacting people, opening accounts, accepting terms, deleting what can't be made again.
 
-Reading, searching, taking notes and correcting mistakes need no yes, within what `HANDOFF.md` rules out. Commit to the branch named in `HANDOFF.md` and push it. Never rewrite history.
+Reading, searching, taking notes and correcting mistakes need no yes, within what `HANDOFF.md` rules out. Commit to a working branch of your own and push it; it goes onto `main` only with the owner's yes. Never rewrite history.
 
 ## Rules for the evidence
 1. Quote a number only from text you have read, never from an abstract or summary. Note the table or section.

@@ -1,6 +1,6 @@
 # Handoff
 
-28 December 2026, 21:10 UTC. Branch: `plan-prep`, the default branch.
+28 December 2026, 21:18 UTC. The current version is on the branch `main`. If you still see a branch `plan-prep`, it is the old name.
 
 ## Where we are
 - **The report is finished** and with the owner, not public: how far agents get, from finding a bug to carrying a product on. It cites 93 sources. Two fresh reviewers (both Claude) backed it; one rival study was added afterwards. No person has checked its numbers.
@@ -15,7 +15,6 @@
 | If the paper: who are the two readers and the third person? | Ask people first. Without them there is no paper (`plan/DESIGN.md`) |
 | If the paper: approve `plan/GOAL.md`, `plan/DESIGN.md` and the pass rules | Only after the two answers above |
 | May the report become public? | Not before a person has checked its main numbers |
-| Rename `plan-prep` to `main`? | Yes, to match the owner's other research repositories |
 
 ## First next step
 Ask the owner: report or paper? The owner wanted to review the decisions of 28 December again, so don't assume an answer.
@@ -26,7 +25,7 @@ Ask the owner: report or paper? The owner wanted to review the decisions of 28 D
 - Don't start any checkpoint, not even the free ones, and don't contact readers.
 - Don't open the full text of any study marked unread in `work/first-looks/pool_two_topics.csv`. The main result needs studies nobody has read. Reviews are the exception: checkpoint 1 reads them.
 - Don't put the report, reviewers' notes, abstracts or anything about the owner's other projects here. Private files go to the private dataset named below.
-- Don't push to a branch called `main`, open a pull request or rewrite history without the owner's yes.
+- Don't push to `main`, open a pull request or rewrite history without the owner's yes. Work on a branch of your own.
 
 ## Traps
 - The search missed or misplaced half or more of the papers we knew. "We found no rival" is weak evidence until it is repaired; one rival sat unread in our own results.
