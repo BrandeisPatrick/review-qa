@@ -27,3 +27,6 @@
 - 02:48 UTC. Second review round started.
 
 - 02:54 UTC. Rounds two and three: both critics again said "back after fixes". Main points: my trial of the new rule broke the rule in agents' favour (corrected; still no job gets a verdict); makers' tests could still decide a verdict; users score 100% by definition when their own findings are the list; the early stop is likely and page one had to say so; three of the four false-alarm studies ran on Claude models. All fixed. Final check started.
+
+- 02:55 UTC. Fourth check: both critics back the plan. Same scores from both, out of 5: new 3, sound 4, clear 4, fit 4. Both are Claude, so this is not an outside opinion.
+- 02:55 UTC. Plan delivered to the owner as a private page. The hourly check is turned off. Work stops here until the owner approves the goal in their own words. No goal is locked, no experiment run, nothing rented or spent.
