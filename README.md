@@ -2,7 +2,7 @@
 
 How far do AI agents get in software quality work, from finding a bug to carrying a whole product on, and what must a person still do?
 
-**Status, 28 December 2026: a report is written and under review. Nothing is launched: no experiment, no paid run, no goal locked.**
+**Status, 28 December 2026: the report is finished and with the owner, not public. Nothing is launched: no experiment, no paid run, no goal locked.**
 
 | Read this | To learn |
 |---|---|

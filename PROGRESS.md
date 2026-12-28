@@ -1,10 +1,10 @@
 # Progress
 
-Last update: 28 December 2026, 05:49 UTC.
+Last update: 28 December 2026, 05:52 UTC.
 
-**Now:** the report is written and corrected twice. Both reviewers are doing a last check.
+**Now:** the report is finished and with the owner, on a private page. Both reviewers backed it.
 **Launched:** nothing. No experiment, no paid run, no rental, no contact with people.
-**Next:** fix what the reviewers still find, then deliver the report to the owner.
+**Next:** nothing until the owner decides the open points in `PLAN.md`. Useful work that needs no approval: a second look at sources read only by abstract, and new papers since 28 December 2026.
 **Waiting for the owner:** the open decisions in `PLAN.md`.
 
 | Part | State |
@@ -20,7 +20,8 @@ Last update: 28 December 2026, 05:49 UTC.
 | Corrections | done |
 | Second review | done: both still said no, over seven points of meaning and order, no longer over digits |
 | Second corrections | done |
-| Last check by both reviewers | running |
+| Last check by both reviewers | done: one more wrong conclusion found and corrected, then both backed the report |
+| Delivered to the owner | done, private page |
 | Check of key numbers by a person | not started |
 
 ## Could not be opened
@@ -29,4 +30,4 @@ PeerJ CS-3695 (a close review on testing through the screen), the data package o
 ## If you pick this up
 1. Ask the owner for the private report and the reading notes.
 2. Look at `evidence/cited_sources.csv`: it says for each cited source where its number stands and who has a stake.
-3. Continue at "Next" above.
+3. Continue at "Next" above. Launch nothing.

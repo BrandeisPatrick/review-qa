@@ -25,8 +25,8 @@ The report also answers five questions: driving a product to completion, noticin
 2. **Screen** titles, then abstracts, with rules written beforehand; a second reader repeats a sample. Done.
 3. **Read** the most important studies in full and log every source with its reading status. Done for the report.
 4. **Write** one page that opens with the answer, with company claims kept apart from outside checks. Done.
-5. **Review** by two fresh reviewers, fix, review again. Running.
-6. **Deliver** to the owner. Next.
+5. **Review** by two fresh reviewers, fix, review again. Done, three rounds.
+6. **Deliver** to the owner. Done.
 
 No averages are pooled across studies: they measure different things.
 
