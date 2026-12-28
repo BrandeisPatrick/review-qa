@@ -37,4 +37,4 @@ Researchers: a journal or conference that takes reviews. arXiv takes a review on
 Approved so far: nothing. The plan needs no paid machines or paid calls. It needs people's time, see `design.md`.
 
 ## What ends it
-A "stop" at any checkpoint, or no two readers. It then stays a report.
+A "stop" for both topics at checkpoints 1 to 3, a "stop" at a later one, or no two readers. It then stays a report.
