@@ -16,7 +16,7 @@ The paper takes one of the two. Checkpoint 3 decides which.
 
 ## Words
 - **Relevant study:** it tests or claims the ability, whatever came out. Failures stay in.
-- **Success claim:** its title or abstract says that agents can do it.
+- **Success claim:** its title or abstract says that agents can do it. A paper on a new tool that reports its agent doing the task counts. One that reports mainly failure, or is unclear, does not.
 - **Unread study:** nobody here has opened its full text. Its abstract was seen while sorting, and the paper says so.
 - **Proof questions,** answered yes, no or not stated ("not stated" counts as no):
 

@@ -1,6 +1,6 @@
 # Handoff
 
-28 December 2026, 06:25 UTC. Branch: `plan-prep`.
+28 December 2026, 06:22 UTC. Branch: `plan-prep`.
 
 ## Where we are
 - The report (how far agents get, from finding a bug to carrying a product on) is finished and with the owner, on a private page. Two fresh reviewers backed it; one rival study was added afterwards. No person has checked its numbers.
@@ -12,7 +12,7 @@ Wait for the owner. They decide whether this stays a report or becomes the narro
 
 ## What not to do
 - Don't start any checkpoint, not even the free ones, and don't contact readers.
-- Don't open the full text of any study marked unread in `work/first-looks/pool_two_topics.csv`. The main result needs studies nobody has read.
+- Don't open the full text of any study marked unread in `work/first-looks/pool_two_topics.csv`. The main result needs studies nobody has read. Reviews are the exception: checkpoint 1 reads them.
 - Don't put the report or anything about the owner's other projects here.
 - Don't push to `main`, open a pull request or rewrite history.
 
