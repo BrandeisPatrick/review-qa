@@ -37,14 +37,16 @@ z2r,Zero2Repo,Dec 2026,https://arxiv.org/abs/2609.38269,Build,"Gradient, McGill 
 vals,Vibe Code Bench 1-100 v1.1,Dec 2026,https://www.vals.ai/benchmarks/vcb-1-100-v1-1,Carry on,Vals AI,Stake,tested and judge,full,Results page
 journey,"SWE-Journey, Tencent",Oct 2026,https://arxiv.org/abs/2610.11559,Carry on,Tencent,Stake,tested,full,Table 2
 mstep,Multi-step SWE,Nov 2026,https://arxiv.org/abs/2611.07166,Carry on,Klavis AI,Stake,tested,full,"Table 5, section 3.3"
+slopp,SlopCodeBench,May 2026,https://arxiv.org/abs/2603.24755,Carry on,"Wisconsin-Madison, MIT and others; grant from Snorkel AI",Outside,tested,full,Table 1
+a11y,Visual accessibility issues in AI developer tools,Aug 2026,https://arxiv.org/abs/2608.05116,Look,University of Texas at Arlington,Outside,,full,Section 3
 slop,"SlopCodeBench, October re-run",Oct 2026,https://github.com/humanlayer/advanced-context-engineering-for-coding-agents/blob/main/benchmarking-new-models-on-slop-code-bench.md,Carry on,HumanLayer re-run of a university test,Stake,tested,full,Update page
-chain,ChainSWE,2026,https://doi.org/10.18653/2026.emnlp-main.371,Carry on,Georgia Tech and others,Outside,tested,full,Table 3
-deeppro,DeepSWE-Pro,Dec 2026,https://arxiv.org/abs/2612.37611,Carry on,"InfiX.ai, Hong Kong Polytechnic",Outside,tested,full,Fig 4 and 5
+chain,ChainSWE,2026,https://doi.org/10.18653/2026.emnlp-main.371,Carry on,"Georgia Tech, one author at NVIDIA",Outside,tested,full,Table 3
+deeppro,DeepSWE-Pro,Dec 2026,https://arxiv.org/abs/2612.37611,Carry on,"InfiX.ai, Hong Kong Polytechnic",Stake,tested,full,Fig 4 and 5
 rsi,RSIBench,Dec 2026,https://arxiv.org/abs/2612.41450,Harness,"Waterloo, British Columbia, Google and others",Stake,tested,full,Sections 4.1 and 4.5
 ai2,Rethinking Harness Evolution,Oct 2026,https://arxiv.org/abs/2607.12227,Harness,"Allen Institute for AI, University of Washington",Outside,tested,full,Table 3
 rrsi,"RRSI, Google",Oct 2026,https://arxiv.org/abs/2609.24972,Harness,Google and universities,Own,tested,full,"Tables 3 and 6, App. E.1"
 e7,Harness or Model?,Sep 2026,https://arxiv.org/abs/2609.11987,Harness,evolutionID,Outside,tested,full,Set-up and cost
-tax,HarnessTax,Dec 2026,https://arxiv.org/abs/2612.05657,Harness,Berkeley,Outside,tested,full,Main results
+tax,HarnessTax,Dec 2026,https://arxiv.org/abs/2612.05657,Harness,"Berkeley, Arena",Stake,tested,full,Main results
 osw,"OSWorld 2.0 results, 27 Dec",Dec 2026,https://osworld-v2.xlang.ai,Act as user,University of Hong Kong,Outside,tested and judge,full,official-results.json
 relia,Reliability of Computer Use Agents,Apr 2026,https://arxiv.org/abs/2604.17849,Act as user,Simular,Stake,tested,full,Fig 1
 grade5,“Act Like a 5th Grader” Is Not Enough,Aug 2026,https://arxiv.org/abs/2608.30033,Act as user,University of Stavanger,Outside,,full,Table 3

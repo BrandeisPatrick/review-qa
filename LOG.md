@@ -37,3 +37,4 @@
 - 05:43 UTC. All of these corrected, five missed papers read in full and added. Second review started.
 - Slip: the search scripts sent a browser's name to arXiv and OpenAlex instead of an honest client name. Corrected in the copies here; found only afterwards.
 - 05:45 UTC. The owner asked for the plan, instructions and progress to be kept here so that any agent can take over, and for nothing to be launched. Added `AGENTS.md`, `PLAN.md`, `PROGRESS.md`, the wide search and the source lists.
+- 05:49 UTC. Second review came back: both reviewers still said no. Worst points: the most relevant study (arXiv 2611.24924) was told too weakly, since its agents did choose what to build; a 53% figure for fresh reviewing agents was described as self-review; the suggested working loop asked for "done when" lines before choosing the feature. All corrected, plus a section on the latest progress. Last check started.

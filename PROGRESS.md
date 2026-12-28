@@ -1,8 +1,8 @@
 # Progress
 
-Last update: 28 December 2026, 05:45 UTC.
+Last update: 28 December 2026, 05:49 UTC.
 
-**Now:** the report is written. Two reviewers are checking the corrected version.
+**Now:** the report is written and corrected twice. Both reviewers are doing a last check.
 **Launched:** nothing. No experiment, no paid run, no rental, no contact with people.
 **Next:** fix what the reviewers still find, then deliver the report to the owner.
 **Waiting for the owner:** the open decisions in `PLAN.md`.
@@ -15,10 +15,12 @@ Last update: 28 December 2026, 05:45 UTC.
 | Abstract screening | done: 4,069 read, 2,747 kept; 407 kept titles had no abstract |
 | Second reading of samples (also by Claude) | done: same decision on 86% of 320 titles and 90% of 300 abstracts |
 | Reading | 1,061 sources logged: 447 in full, 171 in part, 367 by abstract, 76 not opened |
-| Report | written; cites 90 sources |
+| Report | written; cites 92 sources |
 | First review | done: both reviewers said no. Digits were copied well; several meanings were wrong and some contrary results were missing |
 | Corrections | done |
-| Second review | running |
+| Second review | done: both still said no, over seven points of meaning and order, no longer over digits |
+| Second corrections | done |
+| Last check by both reviewers | running |
 | Check of key numbers by a person | not started |
 
 ## Could not be opened
