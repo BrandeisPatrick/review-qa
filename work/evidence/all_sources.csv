@@ -256,7 +256,7 @@ OS-Omni: Benchmarking Generalist Computer-Using Agents on Long-Horizon Workflows
 OSS-Fuzz documentation (Trophies),https://google.github.io/oss-fuzz/,2023,Own,Read in full,"1,2",
 OSS-Fuzz vulnerability repair with CodeRover-S (doi 10.1145/3786583.3786880),https://abhikrc.com/pdf/icse2026-seip.pdf,2026,,Read in full,"1,2,3",
 OSWorld 2.0,https://arxiv.org/abs/2606.29537,2026,,Read in full,"4,7",
-OSWorld 2.0 official leaderboard data,"https://osworld-v2.xlang.ai (official-results.json, 2026-12-27)",2026,,Read in full,"4,7",
+OSWorld 2.0 official leaderboard data,https://osworld-v2.xlang.ai,2026,,Read in full,"4,7",
 Our agent found all 7 missing features. It also lost up to 11 true claims.,https://dev.to/stark97/our-agent-found-all-7-missing-features-it-also-lost-up-to-11-true-claims-30eh,2026,,Read in full,"4,5",
 Our PRs doubled every 45 days. Here's how code review kept up.,https://claude.dev/blog/our-prs-doubled-every-45-days/,2026,,Read in full,"4,7",
 Ouroboros: A Self-Developing Frontier Coding Agent with Reviewed Core Evolution,https://arxiv.org/abs/2608.08311,2026,Own,Read in full,"1,2,3,4,5,6,7",
@@ -485,14 +485,14 @@ Bun 1.4,https://bun.com/blog/bun-v1.4,2026,,Read in part,7,
 Casimir v1.0.0-rc.1 (README only),https://github.com/mikigraf/Casimir,2026,,Read in part,"2,4",
 Certified Tester Foundation Level Syllabus,https://istqb.org/wp-content/uploads/2024/11/ISTQB_CTFL_Syllabus_v4.0.1.pdf,2024,Outside,Read in part,"1,3",
 Claude Fable and Mythos 5.2 launch,https://www.anthropic.com/claude-fable-and-mythos-5-2,2026,,Read in part,"6,7",
-Claude Opus 5.5,,2026,,Read in part,4,Anthropic: Claude Opus 5.5 launch post
+Claude Opus 5.5,https://www.anthropic.com/news/claude-opus-5-5,2026,,Read in part,4,
 CLI-First Development,https://arxiv.org/abs/2612.25155,2026,,Read in part,"1,4",
 Coding Agents are Good First-Time User Testers,https://simedw.com/2026/01/18/agent-user-testing/,2026,,Read in part,"1,4",
 "Complex Agents, Shallow Tests (HarnessTester)",https://arxiv.org/abs/2610.04921,2026,,Read in part,"1,4",
 Computer Use at the Edge of the Statistical Precipice (DigiWorld),https://arxiv.org/abs/2605.08261,2026,,Read in part,"2,4",
 Continuous Integration,https://martinfowler.com/articles/continuousIntegration.html,2000,,Read in part,"1,4",
 Copilot or Culprit? How AI Is Changing Open-Source Bug Reporting and Maintenance,https://arxiv.org/abs/2611.25605,2026,,Read in part,"1,2",
-Copy of the OSWorld leaderboard,,2026,,Read in part,4,presenc.ai OSWorld page
+Copy of the OSWorld leaderboard,https://presenc.ai/research/osworld-computer-use-leaderboard-2026,2026,,Read in part,4,
 CR-Bench: Evaluating the Real-World Utility of AI Code Review Agents,https://arxiv.org/abs/2603.11078,2026,,Read in part,"1,4",
 CUEing User Simulators: Calibrated User Embeddings for Multi-Turn Benchmarking,https://arxiv.org/abs/2610.02460,2026,,Read in part,2,
 "dark-factory-experiment (README, FACTORY.md, decisions log, commits)",https://github.com/coleam00/dark-factory-experiment,2026,,Read in part,"1,3,4,6,7",
@@ -519,7 +519,7 @@ From Tasks to Projects: Long-Horizon Software Engineering Agents,https://arxiv.o
 "Gas Town's Agent Patterns, Design Bottlenecks, and Vibecoding at Scale",https://maggieappleton.com/gastown,2026,,Read in part,"6,7",
 GERALLT,https://arxiv.org/abs/2505.17839,2025,,Read in part,1,
 Getafix: Learning to Fix Bugs Automatically,https://arxiv.org/abs/1902.06111,2019,,Read in part,3,
-GPT-6 Astra,,2026,,Read in part,4,OpenAI: GPT-6 Astra launch post
+GPT-6 Astra,https://openai.com/index/gpt-6-astra/,2026,,Read in part,4,
 "Groundability, Not Scale Alone: When Weak Reviewers Can Audit Strong Coding Agents",https://arxiv.org/abs/2610.01023,2026,,Read in part,4,
 Grounded but Not Immune: Confirmation Bias in Agent-as-a-Judge,https://arxiv.org/abs/2611.05662,2026,,Read in part,4,
 Grounding AI Agents in Contracts: An Empirical Evaluation of Spec-Driven Test Generation,https://arxiv.org/abs/2608.17177,2026,,Read in part,"2,4",
@@ -552,7 +552,7 @@ Microsoft Agent Experience index page,https://microsoft.github.io/agent-experien
 MLLM as a UI Judge: Benchmarking Multimodal LLMs for Predicting Human Perception of User Interfaces,https://arxiv.org/abs/2510.08783,2025,,Read in part,4,
 Momentic QA-Bench,https://github.com/momentic/qa-bench,2026,,Read in part,1,
 NaviDroid (CHI 2022),https://arxiv.org/abs/2201.12085,2022,,Read in part,1,
-Navigating Open Source Software Development in the Generative AI Era,,2026,,Read in part,"4,6","Linux Foundation, Oct 2026 (PDF)"
+Navigating Open Source Software Development in the Generative AI Era,https://www.linuxfoundation.org/hubfs/Research%20Reports/Navigating-Open-Source-Software-Development-in-the-Generative-AI-Era.pdf,2026,,Read in part,"4,6",
 NorthCUA Technical Report: Turbocharging Computer-Use Agents through Experience at Scale,https://arxiv.org/abs/2611.02102,2026,,Read in part,"3,4",
 On the Risks of using LLM-Generated Tests for Regression Testing,https://arxiv.org/abs/2610.11835,2026,,Read in part,4,
 "One PR, a million lines of Rust: what it did to Bun bug reports",https://asmyshlyaev177.github.io/bun-rust-rewrite-analysis/,2026,,Read in part,7,
@@ -577,7 +577,7 @@ SapFix: Automated End-to-End Repair at Scale,https://web.eecs.umich.edu/~weimerw
 Self-Attribution Bias: When AI Monitors Go Easy on Themselves,https://arxiv.org/abs/2603.04582,2026,,Read in part,4,
 Self-Evolving Coding Agents,https://arxiv.org/abs/2608.03392,2026,,Read in part,"3,7",
 Self-Preference Bias in Rubric-Based Evaluation of Large Language Models,https://arxiv.org/abs/2604.06996,2026,,Read in part,4,
-Seminar paper summarising the growth of software testing,,2004,,Read in part,1,Helsinki seminar paper (test eras)
+Seminar paper summarising the growth of software testing,https://cs.helsinki.fi/u/kerola/tkhist/k2004/alustukset/testaus/TestHist.pdf,2004,,Read in part,1,
 SHERLOC: Structured Diagnostic Localization for Code Repair Agents,https://arxiv.org/abs/2606.24820,2026,,Read in part,2,
 SimAB,https://arxiv.org/abs/2603.01024,2026,,Read in part,4,
 Six levels of agentic software engineering,https://www.dash0.com/knowledge/the-six-levels-of-agentic-software-engineering,2026,,Read in part,"3,4,6",
@@ -638,7 +638,7 @@ Agentic Harness Engineering: Observability-Driven Automatic Evolution of Coding-
 Agentic Much? Adoption of Coding Agents on GitHub,https://arxiv.org/abs/2601.18341,2026,,Abstract only,"3,6",
 Agentic Persona Control,https://arxiv.org/abs/2601.15290,2026,,Abstract only,2,
 Agentic Reinforcement Learning for Real-World Code Repair,https://arxiv.org/abs/2510.22075,2025,,Abstract only,3,
-"Agentic Software Engineering: A Review of AI Agents, Lifecycle Integration, Governance",,2026,,Abstract only,"3,6",AMCIS 2026 paper 1620
+"Agentic Software Engineering: A Review of AI Agents, Lifecycle Integration, Governance",https://aisel.aisnet.org/amcis2026/conftheme/conftheme/22/,2026,,Abstract only,"3,6",
 Agentic Software Issue Resolution with Large Language Models: A Survey,https://arxiv.org/abs/2512.22256,2025,,Abstract only,"2,3",
 AgenticRecTune: Multi-Agent with Self-Evolving Skillhub for Recommendation System Optimization,https://arxiv.org/abs/2604.26969,2026,,Abstract only,"5,6,7",
 AgentPersonaBench,https://arxiv.org/abs/2610.04379,2026,,Abstract only,2,
@@ -986,7 +986,7 @@ Who Maintains Agent Skills?,https://arxiv.org/abs/2609.05677,2026,,Abstract only
 Why Are AI Agent Involved Pull Requests (Fix-Related) Remain Unmerged?,https://arxiv.org/abs/2602.00164,2026,,Abstract only,3,
 Will It Survive? Deciphering the Fate of AI Agent-Authored Code in Open Source,https://arxiv.org/abs/2601.16809,2026,,Abstract only,"6,7",
 xDailyBench: Benchmarking LLMs on Professional Consultation for Real-Life Problems,https://arxiv.org/abs/2609.07784,2026,,Abstract only,5,
-12-day seven-company AI experiment,,2026,,Not opened,7,digitaltoday.co.kr (page not recorded)
+12-day seven-company AI experiment,https://www.digitaltoday.co.kr/en/view/140517/ai-agents-fail-to-run-businesses-spend-45-million-won-and-make-only-96-dollars-in-revenue,2026,,Not opened,7,
 A Taxonomy of Failing Bug Reproduction Tests on SWT-Bench,https://arxiv.org/abs/2611.13395,2026,,Not opened,"2,4",
 Agentic Audio Moderator vs Human Moderator,https://doi.org/10.1145/3772318.3791653,2026,,Not opened,1,
 Agentic Evolution,,2026,,Not opened,7,Microsoft Research 2026 (no link kept)
@@ -998,16 +998,16 @@ Analysis of LLMs vs Human Experts in Requirements Engineering,https://arxiv.org/
 AxDafny: Agentic Verified Code Generation in Dafny,https://arxiv.org/abs/2606.32007,2026,,Not opened,"4,6",
 Benchmarking AI vs Human Decision-Making in Product Management: A Controlled Study on Prioritization and Roadmap Quality,https://edas.info/web/southeastcon2026/program.html,2026,,Not opened,5,
 Benchmarks as Software: Terminal-Bench and the Case for Continuous Benchmarks,https://arxiv.org/abs/2611.08417,2026,,Not opened,4,
-Bug-Fixing in the Age of AI: Human vs. Agentic Pull Requests,,,,Not opened,3,title:Bug-Fixing in the Age of AI
+Bug-Fixing in the Age of AI: Human vs. Agentic Pull Requests,https://doi.org/10.1145/3793302.3793570,,,Not opened,3,
 Business Arena: Benchmarking LLM agents in a realistic marketplace,https://arxiv.org/abs/2608.08621,2026,,Not opened,"5,7",
-Can LLMs Generate User Stories and Assess Their Quality?,,2026,,Not opened,5,TSE 2026 (no link kept)
+Can LLMs Generate User Stories and Assess Their Quality?,https://doi.org/10.1109/tse.2026.3670612,2026,,Not opened,5,
 CEO-Bench: Can agents play the long game?,https://arxiv.org/abs/2606.18543,2026,,Not opened,"5,7",
 ChainSWE,https://aclanthology.org/2026.emnlp-main.371,2026,,Not opened,"3,7",
 CL-Bench (title from search result only),https://arxiv.org/abs/2606.05661,2026,,Not opened,4,
 ClawLoop: Self-Improving Agents via Harness-Native Training Loop,https://arxiv.org/abs/2610.14118,2026,,Not opened,3,
 Coding Agents (Don't) Adhere to Process Requirements,https://arxiv.org/abs/2612.12229,2026,,Not opened,4,
 CoffeeBench,https://arxiv.org/abs/2606.16613,2026,,Not opened,7,
-Commit0,,2024,,Not opened,6,Commit0
+Commit0,https://arxiv.org/abs/2412.01769,2024,,Not opened,6,
 Cursor Bugbot (company page),,2026,,Not opened,"1,3,4",Cursor Bugbot (company page)
 Design system-compliant UI generation with LLM agents,https://doi.org/10.1145/3772363.3798616,2026,,Not opened,6,
 Devin / Cognition self-testing (company page),,2026,,Not opened,"1,3,4",Devin / Cognition self-testing (company page)
@@ -1019,7 +1019,7 @@ From Code Completion to Agentic Development,https://doi.org/10.1007/s41019-026-0
 FrontierSWE,,2026,,Not opened,"3,4,5,6,7",no id found
 Google study on hidden bugs in agent runs (news),https://itbrief.co.nz/story/google-study-finds-ai-coding-agents-miss-hidden-bugs,2026,,Not opened,"1,4",
 Guardrails beat guidance (title from search result only),https://arxiv.org/abs/2604.11088,2026,,Not opened,3,
-Hephaestus: A Supervised Agent for AI-Driven Software Development,,,,Not opened,6,title:Hephaestus
+Hephaestus: A Supervised Agent for AI-Driven Software Development,https://doi.org/10.5753/sbes.2026.28566,,,Not opened,6,
 How AI-generated images affect human preference and trust in websites,https://doi.org/10.1145/3772363.3798849,2026,,Not opened,4,
 KernelPath,https://aclanthology.org/2026.emnlp-main.2201,2026,,Not opened,2,
 LLM Agents for Autonomous System Testing: Semi-structured Literature Review,https://doi.org/10.1007/978-3-032-24216-7_9,2026,,Not opened,1,
@@ -1027,7 +1027,7 @@ Martian code review benchmark,https://codereview.withmartian.com,2026,,Not opene
 "More rounds, more noise: Why multi-turn review fails to improve cross-context verification",https://arxiv.org/abs/2603.16244,2026,,Not opened,4,
 "Musolff, Demirer & Yang (file could not be read)",https://www.ftc.gov/system/files/ftc_gov/pdf/musolffdemireryang.pdf,2026,,Not opened,6,
 "NBER w35275 (refused, 403; believed to be Demirer, Musolff & Yang 2026, not verified)",https://www.nber.org/system/files/working_papers/w35275/w35275.pdf,2026,,Not opened,6,
-Owner support-ticket case,,2026,,Not opened,"5,6",stack-archive.com (page not recorded)
+Owner support-ticket case,https://stack-archive.com/blog/ai-agent-roadmap-support-tickets-evals-owner-2026/,2026,,Not opened,"5,6",
 PARC,https://arxiv.org/abs/2512.03549,2025,,Not opened,7,
 PatchlessBench (news),https://aiweekly.co/alerts/patchlessbench-top-coding-agent-misses-59-of-silent-fixes,2026,,Not opened,1,
 PegasusAgent (AMD),https://doi.org/10.1145/3793655.3793739,2026,,Not opened,3,
@@ -1048,7 +1048,7 @@ Software testing: general concepts,,2022,,Not opened,1,ISO/IEC/IEEE 29119-1
 Spec2Repo: Benchmarking Coding Agents on Software Generation from Behavioral Specifications,https://arxiv.org/abs/2612.13254,2026,,Not opened,6,
 SpecGuard: Proving a Task Is Broken Before the Agent Cheats,https://arxiv.org/abs/2610.09159,2026,,Not opened,4,
 State of AI-assisted Software Development 2025,,2025,,Not opened,"6,7",DORA 2025 report
-Survey-informed vision of open-source agents,,2026,,Not opened,"5,7",Zenodo 23355208
+Survey-informed vision of open-source agents,https://doi.org/10.5281/zenodo.23355207,2026,,Not opened,"5,7",
 SWE-Lancer,,2025,,Not opened,"6,7",SWE-Lancer
 Synthetic users,,2026,,Not opened,2,TianPan blog
 The Growth of Software Testing,https://doi.org/10.1145/62959.62965,1988,,Not opened,1,

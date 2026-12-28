@@ -1,12 +1,14 @@
 # Handoff
 
-28 December 2026, 21:18 UTC. The current version is on the branch `main`. If you still see a branch `plan-prep`, it is the old name.
+28 December 2026, 22:24 UTC. The current version is on the branch `main`. If you still see a branch `plan-prep`, it is the old name.
 
 ## Where we are
 - **The report is finished** and with the owner, not public: how far agents get, from finding a bug to carrying a product on. It cites 93 sources. Two fresh reviewers (both Claude) backed it; one rival study was added afterwards. No person has checked its numbers.
 - **A narrow review paper is only proposed.** Its question is in `plan/GOAL.md`, its six checkpoints are in `checkpoints/`. Two critics (both Claude) back them. None has started.
 - Nothing is locked, launched or spent.
 - Proof: `log/journal.md` says what was done, `log/runs.md` what was run, `work/data_list.csv` where every file is.
+
+- **The data is ready to use:** the private Hugging Face dataset `BrandeisPatrick/review-qa-private` holds eight cleaned and linked tables (sources, findings, corrections, notes, search records, known papers, outside test sets, paper texts). Start with its data card, which also lists what is missing.
 
 ## Open decisions, all the owner's
 | Decision | Advice |
@@ -31,7 +33,7 @@ Ask the owner: report or paper? The owner wanted to review the decisions of 28 D
 - The search missed or misplaced half or more of the papers we knew. "We found no rival" is weak evidence until it is repaired; one rival sat unread in our own results.
 - arXiv's search service refused most requests, and ACM, IEEE, Scopus and Web of Science were not searched. A close review, PeerJ CS-3695, could not be opened.
 - Claude did all the reading. Digits were mostly copied well; meanings were often wrong.
-- Read a paper's own page before trusting a note: the notes were not corrected after the reviews, the report was.
+- Read a paper's own page before trusting a note: the notes were not corrected after the reviews, the report was. The known errors are in the dataset's table `corrections`.
 - Scripts in `work/` ran in a flat temporary folder; their paths need changing.
 
 ## What is running, and what it costs
@@ -39,6 +41,6 @@ Nothing. The check for locked pages runs on each push and is free.
 
 ## Access needed, by name only
 - GitHub: write access to this repository.
-- Hugging Face: read access to the private dataset `BrandeisPatrick/review-qa-private`, and write access if private files are to be added. It holds the report, the reading notes, the reviews and the search records with abstracts.
+- Hugging Face: read access to the private dataset `BrandeisPatrick/review-qa-private`, and write access if private files are to be added. It holds the eight tables, the report, the reading notes, the reviews and the search records with abstracts.
 - The owner's private pages show the same report, notes and checkpoint overview. Not needed for the work.
 - No Runpod, no paid interface, no other key.

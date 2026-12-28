@@ -42,7 +42,7 @@ noticing,"Turning Intent into Specifications: A Benchmark and an Interactive Use
 noticing,InteractWeb-Bench: Can Multimodal Agent Escape Blind Execution in Interactive Website Generation?,2604.27419,yes,yes,yes
 noticing,Ambig-SWE,2502.13069,yes,yes,yes
 noticing,LLM-Based Discovery of Latent Requirements from Stakeholder Conversations (LENS),2606.25867,yes,yes,yes
-noticing,LLMREI: automating requirements elicitation interviews,2507.02564,no,no,no
+noticing,LLMREI: automating requirements elicitation interviews,2507.02564,yes,yes,yes
 noticing,Characterizing Visual Accessibility Issues in AI Developer Tools,2608.05116,yes,no,no
 noticing,TheBotCompany,2603.25928,yes,yes,no
 noticing,WebsiteBench,2612.39766,yes,yes,no

@@ -26,12 +26,12 @@ Not run. First look, which doesn't count as the test (one Claude reader, 30 rand
 
 | | Noticing | Carrying on |
 |---|---|---|
-| Known papers the search found and sorted correctly | 16 of 51 | 39 of 80 |
-| Studies in our list, reviews left out | 182 | 492 |
-| of these unread | 151 | 410 |
+| Known papers the search found and sorted correctly | 17 of 51 | 39 of 80 |
+| Studies in our list, reviews left out | 180 | 492 |
+| of these unread | 149 | 410 |
 | Relevant in the sample | 7 of 30 | 5 of 30 |
 | Success claims in the sample | 4 of 30 | 2 of 30 |
-| Unread success claims this suggests | about 20 (8 to 45) | about 27 (8 to 87) |
+| Unread success claims this suggests | about 20 (8 to 44) | about 27 (8 to 87) |
 
 The lists were sorted by an older, different definition, and 12 of the 30 on carrying on were about agents that improve themselves, which are out.
 

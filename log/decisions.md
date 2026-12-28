@@ -14,3 +14,4 @@ Newest last. Only add at the end, never edit.
 - 2026-12-28, 20:57 UTC. **Owner:** prepare every research project for handoff to another agent, which will review it.
 - 2026-12-28, 21:00 UTC. **Owner:** one repository per research project, no separate private one; private data and models go to Hugging Face.
 - 2026-12-28, 21:17 UTC. **Owner:** the branch `plan-prep` becomes `main` and stays the default. Nothing else is approved by this; report or paper stays open.
+- 2026-12-28, 21:50 UTC. **Owner:** curate a better data set for the agents that take over and put it on Hugging Face.
