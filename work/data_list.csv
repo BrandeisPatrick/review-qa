@@ -1,4 +1,5 @@
 where,access,path,bytes,sha256
+"GitHub, this repository",public,work/data-card.md,10046,35758642ec8abc78f2365c1238db8ed612f0d1a6da6b8001a4aec15f9759542b
 "GitHub, this repository",public,work/evidence/README.md,605,4ff77dd4c1e15fb7db65745e508e77fae043ab9dca1b7af9c6b312b47ccf3128
 "GitHub, this repository",public,work/evidence/all_sources.csv,135220,42d132e6fa8841a087f06664bd66e626fb53ff4c0fd3aafc096fed985138c739
 "GitHub, this repository",public,work/evidence/cited_sources.csv,13415,77647d3176306600c186a5abb6e92914f3925a7c2105a299ca8ec72643a7b099

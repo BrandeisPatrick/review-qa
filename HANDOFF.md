@@ -1,6 +1,6 @@
 # Handoff
 
-28 December 2026, 22:24 UTC. The current version is on the branch `main`. If you still see a branch `plan-prep`, it is the old name.
+28 December 2026, 22:25 UTC. The current version is on the branch `main`. The branches `plan-prep` and `curated-data` are older and hold nothing that `main` lacks.
 
 ## Where we are
 - **The report is finished** and with the owner, not public: how far agents get, from finding a bug to carrying a product on. It cites 93 sources. Two fresh reviewers (both Claude) backed it; one rival study was added afterwards. No person has checked its numbers.
@@ -8,7 +8,7 @@
 - Nothing is locked, launched or spent.
 - Proof: `log/journal.md` says what was done, `log/runs.md` what was run, `work/data_list.csv` where every file is.
 
-- **The data is ready to use:** the private Hugging Face dataset `BrandeisPatrick/review-qa-private` holds eight cleaned and linked tables (sources, findings, corrections, notes, search records, known papers, outside test sets, paper texts). Start with its data card, which also lists what is missing.
+- **The data is ready to use:** the private Hugging Face dataset `BrandeisPatrick/review-qa-private` holds eight cleaned and linked tables (sources, findings, corrections, notes, search records, known papers, outside test sets, paper texts). Start with its data card (copy: `work/data-card.md`), which also lists what is missing.
 
 ## Open decisions, all the owner's
 | Decision | Advice |

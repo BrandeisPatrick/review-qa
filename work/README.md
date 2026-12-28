@@ -8,7 +8,7 @@
 | `evidence/` | every source with its reading status, and the sources the report cites | public |
 | `first-looks/` | small counts made while designing the checkpoints | public |
 | `trial-search/` | an earlier, narrower trial search; the wide search started from its records | public |
-| Hugging Face dataset `BrandeisPatrick/review-qa-private` | **start here:** eight linked tables in `data/`, described in its data card. Also the original files: report, notes, reviews, first plan, raw search answers | private |
+| Hugging Face dataset `BrandeisPatrick/review-qa-private` | **start here:** eight linked tables in `data/`, described in its data card (copy: `data-card.md`). Also the original files: report, notes, reviews, first plan, raw search answers | private |
 | Only on a temporary machine | downloaded papers and web pages, about 2.6 GB. Not saved: they are other people's work and can be fetched again from the links in `evidence/all_sources.csv`. 18 sources have no link, only a description of the place; 3 of these were read in full or in part. The text of 288 papers with an open licence is in the private dataset | will be lost |
 
 No model was trained and no experiment was run, so there are no models and no experiment results.
