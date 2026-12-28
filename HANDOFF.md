@@ -8,7 +8,7 @@
 - Nothing is locked, launched or spent.
 
 ## Next step
-Wait for the owner. They decide whether this stays a report or becomes the narrow paper. If they choose the paper: they approve `plan/goal.md`, `plan/design.md` and the pass rules in `checkpoints/` in their own words, and two readers agree to take part. Then change "draft" and "proposed" to "approved", lock those pages and start with `checkpoints/1-still-open.md`.
+Wait for the owner, who reviews the research decisions of 28 December again (see the end of `log/decisions.md`). They decide whether this stays a report or becomes the narrow paper. If they choose the paper: they approve `plan/goal.md`, `plan/design.md` and the pass rules in `checkpoints/` in their own words, and two readers agree to take part. Then change "draft" and "proposed" to "approved", lock those pages and start with `checkpoints/1-still-open.md`.
 
 ## What not to do
 - Don't start any checkpoint, not even the free ones, and don't contact readers.

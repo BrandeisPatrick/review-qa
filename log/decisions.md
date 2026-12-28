@@ -9,3 +9,4 @@ Newest last. Only add at the end, never edit.
 - 2026-12-28, 06:25 UTC. **Agent, proposal only:** the paper takes one topic instead of two; six checkpoints instead of eight; readers are found before the start. Reason: two fresh critics rejected the first version, mainly because its yardstick nearly decided the result in advance and because people came in too late.
 - 2026-12-28, 06:25 UTC. **Agent, proposal only:** 40 unread success claims are needed instead of 30. Reason: if 15 in 100 turn out not to fit, 30 claims leave too few to read, while 40 leave enough in 97 of 100 cases.
 - **Open, owner:** stay a report or go on to the narrow paper. No goal and no pass rule is approved.
+- 2026-12-28, 06:24 UTC (noted 06:26). **Owner:** wants to review the research decisions of this night again the next day. Until then they are provisional, report or paper stays open, and nothing starts.
