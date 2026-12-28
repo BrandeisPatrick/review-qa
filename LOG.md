@@ -15,3 +15,7 @@
 
 - 02:27 UTC. Trial search finished. 3,492 records to screen after duplicates and non-papers; 26 of a random 150 kept. A narrow rule (found, missed or false reports against a list, people or a tool) would leave about 116 (50 to 265). That rule was written after seeing the sample, so it is a guess until fixed. The first string found 13 of 16 known papers; the second, not tuned on them, 75 of 99 further known papers; the last, tuned on both, 106 of 115.
 - Slip: two arXiv jobs overlapped for a few minutes, against that site's one-at-a-time rule. Stopped; no data affected.
+
+- Correction: the entry timed "02:00 Twelve parallel reading and search tasks started" has a wrong time. It was about 01:42.
+- 02:36 UTC. A fresh checker compared about 60 study figures in the draft plan with the papers. One was wrong: the best single panel in arXiv 2612.36825 found 21 of 60, not 15 (15 is one agent repeated). Several table labels did not say when a tool was the authors' own. All fixed. The results table now shows every fully read study that prints a share for both sides, not a selection.
+- 02:36 UTC. Two independent critics started. They see only the draft goal and the plan.
