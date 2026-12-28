@@ -9,9 +9,9 @@ Does at least one topic have enough unread success claims, and does our search f
 As the search stands, neither topic has 40. After the repair, at least one has.
 
 ## Test
-1. Repair the search with the known papers it missed.
-2. Test it once, on 40 fresh papers per topic, collected from 2026 conference lists and citation links by a helper who never saw the search words. If fewer exist, use the same shares, but never fewer than 20 papers. "Found" means: in our final list for that topic.
-3. Count the unread success claims in the final list.
+1. Repair the search with the known papers it missed. Then sort all kept records again by the words in `plan/goal.md`. What is left for a topic is its final list.
+2. Test it once, on 40 fresh papers per topic, collected from 2026 conference lists and citation links by a helper who never saw the search words. If fewer exist, use the same shares, rounded up, but never fewer than 20 papers. "Found" means: in our final list for that topic.
+3. Count every unread success claim in the final list; no sampling.
 
 ## Pass rule
 Each topic is judged alone.
@@ -19,19 +19,21 @@ Each topic is judged alone.
 - **Change:** 40 claims, but only 20 to 31 of 40 found. The paper speaks only for the databases searched and prints the miss rate.
 - **Stop:** fewer than 40 claims, fewer than 20 of 40 found, or fewer than 20 test papers. The topic is dropped; if both are, the paper ends and at most a short position paper remains.
 
-If both topics pass, the one with more unread success claims is taken.
+Topics that stopped are out. If both are left, "go" beats "change"; if they are equal, the one with more unread success claims is taken.
 
 ## Result
 Not run. First look, which doesn't count as the test (one Claude reader, 30 random abstracts per topic, data in `work/first-looks/`):
 
 | | Noticing | Carrying on |
 |---|---|---|
-| Known papers the search found and sorted correctly | 15 of 51 | 40 of 84 |
+| Known papers the search found and sorted correctly | 16 of 51 | 39 of 80 |
 | Studies in our list, reviews left out | 182 | 492 |
-| of these unread | 156 | 419 |
+| of these unread | 151 | 410 |
 | Relevant in the sample | 7 of 30 | 5 of 30 |
 | Success claims in the sample | 4 of 30 | 2 of 30 |
-| Unread success claims this suggests | about 21 (8 to 46) | about 28 (8 to 89) |
+| Unread success claims this suggests | about 20 (8 to 45) | about 27 (8 to 87) |
+
+The lists were sorted by an older, slightly wider definition, and 12 of the 30 on carrying on were about agents that improve themselves, which are out.
 
 ## Decision
 None yet.

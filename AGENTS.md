@@ -3,14 +3,14 @@
 Read this, then `HANDOFF.md`, then `plan/goal.md`. Each fact stands in one place only: link to it, don't copy it.
 
 ## Drift rules
-1. Only the owner changes the question, a pass rule, the data that counts, or the budget.
+1. Only the owner changes the question, the words that define it, a pass rule, the data that counts, or the budget.
 2. If the work needs such a change: stop and ask. After the owner's yes, copy the old page to `plan/old/` with its version number, write the new version, and add a line to `log/decisions.md`.
 3. Results seen before a goal change are only hints. They can't confirm the new goal.
 4. Reread `plan/goal.md` before each checkpoint.
-5. At each checkpoint a fresh agent sees only `plan/goal.md` and that checkpoint's page with its result. It answers: does this still answer the question? Was a question, rule, data set or budget changed on the way? Then it writes go, change or stop. The agent that did the work never judges it.
+5. At each checkpoint a fresh agent sees only `plan/goal.md` and that checkpoint's page with its result. It answers: does this still answer the question? Was a question, rule, data set or budget changed on the way? Then it writes go, change or stop. The agent that did the work never judges it. Because the judge sees nothing else, the result must state every earlier change that affects it, such as a dropped question.
 6. After each checkpoint a fresh agent takes over from this repository alone. If it can't, the handoff is repaired before anything else.
 7. Once the owner approves a page, lock it: run `python3 .github/check_locks.py lock <page>` and commit the line it adds to `plan/locks.txt`. On checkpoint pages only the part above "Result" is locked.
-8. The check runs free on every push and flags edits to locked pages and to old log entries. It flags, it can't prevent, and it can't tell who wrote an acceptance. A flag is cleared only by the owner's yes, noted at the end of `log/decisions.md` as `ACCEPTED BY OWNER <commit>`.
+8. The check runs free on every push and flags edits to locked pages and to old log entries. It flags, it can't prevent, and it can't tell who wrote an acceptance. A flag is cleared only by the owner's yes, noted at the end of `log/decisions.md` on a line of its own that starts with `ACCEPTED BY OWNER <commit>`.
 
 ## Ask the owner first, each time
 - Any experiment, test run, model run or paid call; spending or renting anything.
@@ -18,7 +18,7 @@ Read this, then `HANDOFF.md`, then `plan/goal.md`. Each fact stands in one place
 - Pushing to `main`, opening or merging a pull request.
 - Contacting people, opening accounts, accepting terms, deleting what can't be made again.
 
-Reading, searching, taking notes and correcting mistakes need no yes. Commit to the branch named in `HANDOFF.md` and push it. Never rewrite history.
+Reading, searching, taking notes and correcting mistakes need no yes, within what `HANDOFF.md` rules out. Commit to the branch named in `HANDOFF.md` and push it. Never rewrite history.
 
 ## Rules for the evidence
 1. Quote a number only from text you have read, never from an abstract or summary. Note the table or section.

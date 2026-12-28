@@ -19,9 +19,11 @@ Yes, after one question is reworded. Claude does worse than either person.
 - **Reading:** for each proof question, the same answer in 26 of 30, and in two of three cases where either says yes, both do.
 - **Fairness:** at least 8 of the 10 convincing studies show full proof, and at least 8 of the 10 weak ones don't.
 
+If checkpoint 2 dropped "full proof", fairness is not scored.
+
 What follows:
 - **Go:** all three hold.
-- **Change:** a question both call unnecessary is dropped; if only one does, the third person decides. A question that fails is reworded once and tried on 15 other studies, passing at 13. If sorting fails or more than 3 are wanted back, the sorting is redone once and checkpoint 3 is counted again. If fairness fails, the questions are reworded once; if it fails again, "full proof" is dropped as in checkpoint 2. If a question was dropped or reworded, checkpoint 2 is repeated before the lock.
+- **Change:** a question both call unnecessary is dropped; if only one does, the third person decides. A question that fails is reworded once and tried on 15 other studies, passing at 13. If sorting fails or more than 3 are wanted back, the sorting is redone once and checkpoint 3 is counted again. If fairness fails, the questions are reworded once; if it fails again, "full proof" is dropped as in checkpoint 2. If a question was dropped or reworded, checkpoint 2 is repeated before the lock; if that drops the chosen topic, the paper ends.
 - **Stop:** fewer than two proof questions survive, or sorting fails twice.
 
 Whatever comes out, the paper prints how many studies we probably missed.

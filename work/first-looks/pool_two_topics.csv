@@ -41,7 +41,7 @@ id,topic,title,year,arxiv,doi,is_review,full_text_opened
 2597,noticing,"""She was useful, but a bit too optimistic"": Augmenting Design with Interactive Virtual Personas",2025,2508.19463,10.1016/j.ijhcs.2025.103646,no,no
 2634,noticing,Building Software Functional Requirements Lists Using RAG with Distinct LLMs in Multiple Interactions,2025,,https://doi.org/10.1109/re63999.2025.00077,no,no
 2643,noticing,LLM-Assisted Requirements Engineering in Agile MDD: Industry Insights and Validation,2025,,https://doi.org/10.1109/re63999.2025.00043,no,no
-2644,noticing,LLMREI: Automating Requirements Elicitation Interviews with LLMs,2025,,https://doi.org/10.1109/re63999.2025.00013,no,no
+2644,noticing,LLMREI: Automating Requirements Elicitation Interviews with LLMs,2025,,https://doi.org/10.1109/re63999.2025.00013,no,yes
 2653,noticing,Requirements Elicitation Follow-Up Question Generation,2025,,https://doi.org/10.1109/re63999.2025.00021,no,no
 2679,noticing,Automatically Augmenting GitHub Issues with Informative User Reviews,2025,,https://doi.org/10.1109/icsme64153.2025.00045,no,no
 2726,noticing,Large Language Models (LLMs) for Requirements Engineering (RE): A Systematic Literature Review,2025,2509.11446,https://doi.org/10.48550/arxiv.2509.11446,yes,no
@@ -61,8 +61,8 @@ id,topic,title,year,arxiv,doi,is_review,full_text_opened
 4044,noticing,Ask or Assume? Uncertainty-Aware Clarification-Seeking in Coding Agents,2026,,https://doi.org/10.18653/2026.findings-emnlp.15,no,no
 4067,noticing,Automating Requirements Elicitation Interviews with LLMs,2026,,https://doi.org/10.18420/se2026_04,no,no
 4075,noticing,Avaliação do Impacto da Engenharia de Prompt na Elicitação e Documentação de Requisitos com LLMs,2026,,https://doi.org/10.29327/1884517.29-19,no,no
-4141,noticing,Can LLMs Identify Missing Elements in Requirements Elicitation? An Empirical Evaluation Using Production-Derived User Stories in an Industry Setting,2026,,https://doi.org/10.4230/lipics.esem.2026.82,no,no
-4176,noticing,Coding Agents Don’t Know When to Act,2026,,https://doi.org/10.52202/087202-0599,no,no
+4141,noticing,Can LLMs Identify Missing Elements in Requirements Elicitation? An Empirical Evaluation Using Production-Derived User Stories in an Industry Setting,2026,,https://doi.org/10.4230/lipics.esem.2026.82,no,yes
+4176,noticing,Coding Agents Don’t Know When to Act,2026,,https://doi.org/10.52202/087202-0599,no,yes
 4191,noticing,Context-aware LLMs for healthcare requirements engineering,2026,,https://doi.org/10.54941/ahfe1007500,no,no
 4240,noticing,Desarrollo de un sistema software usando Copilot,2026,,,no,no
 4242,noticing,Design Space of Interactive Persona Systems: A Systematic Literature Review of the Evolution of Personas in the Age of Generative AI,2026,,10.28945/5812,yes,no
@@ -133,7 +133,7 @@ id,topic,title,year,arxiv,doi,is_review,full_text_opened
 9864,noticing,Debugging Requirements Interview Scripts: A Framework for Quality Assessment,2026,,https://doi.org/10.1109/re68928.2026.00007,no,no
 9877,noticing,Exploring Multiple Sources to Enhance LLM Effectiveness in Non-Functional Requirements Elicitation,2026,,https://doi.org/10.1109/re68928.2026.00051,no,no
 9883,noticing,Human-LLM Collaboration for Context-Dependent Requirements Engineering Tasks,2026,,https://doi.org/10.1109/re68928.2026.00061,no,no
-9888,noticing,LLM-Based Discovery of Latent Requirements from Stakeholder Conversations: Preliminary Results from Industry,2026,,https://doi.org/10.1109/rew72749.2026.00016,no,no
+9888,noticing,LLM-Based Discovery of Latent Requirements from Stakeholder Conversations: Preliminary Results from Industry,2026,,https://doi.org/10.1109/rew72749.2026.00016,no,yes
 9919,noticing,Towards LLM-Based Conversational Requirements Elicitation with Integrated Requirements Quality Assessment,2026,,https://doi.org/10.1109/re68928.2026.00062,no,no
 10154,noticing,"A Unified Issue Resolution Benchmark for Requirement Clarification, Planning, and Code Generation for Coding Agents",2026,2608.09072,https://doi.org/10.48550/arxiv.2608.09072,no,yes
 10250,noticing,Automated Software Requirements Elicitation: A Systematic Mapping Study,2026,,https://doi.org/10.3390/info17080777,yes,no
@@ -172,11 +172,11 @@ id,topic,title,year,arxiv,doi,is_review,full_text_opened
 12506,noticing,FDE-Bench: Evaluating End-to-End Delivery from Underspecified Real-World Business Requests,2026,2610.14539,https://doi.org/10.48550/arxiv.2610.14539,no,no
 12698,noticing,COSPEC: A Specification Elicitation Framework for Context Co-Construction with LLMs,2026,,https://doi.org/10.3390/software5040044,no,no
 12707,noticing,FDE-Gym: The Last Mile of AI Delivery,2026,2610.22350,https://doi.org/10.48550/arxiv.2610.22350,no,yes
-12970,noticing,Requirements Engineering with Generative AI: A Systematic Literature Review of Using AI Agents for Requirements Engineering Automation,2026,,https://doi.org/10.3390/automation7050169,yes,no
+12970,noticing,Requirements Engineering with Generative AI: A Systematic Literature Review of Using AI Agents for Requirements Engineering Automation,2026,,https://doi.org/10.3390/automation7050169,yes,yes
 13267,noticing,Precedent or Intent? What Coding Agents Follow When Evolving Existing Code,2026,2610.38244,https://doi.org/10.48550/arxiv.2610.38244,no,no
 13289,noticing,Early Prediction of Cross-Service Implementation Scope: Evidence and Limits from Multiple Microservice Projects,2026,2610.39640,https://doi.org/10.48550/arxiv.2610.39640,no,no
 13369,noticing,When Should AI Agents Ask? Clarification Requests Under Limited Human Attention,2026,2610.41129,https://doi.org/10.48550/arxiv.2610.41129,no,no
-13388,noticing,Do Coding Agents Catch Their Own Bugs? (They Don't.),2026,2611.01181,https://doi.org/10.48550/arxiv.2611.01181,no,no
+13388,noticing,Do Coding Agents Catch Their Own Bugs? (They Don't.),2026,2611.01181,https://doi.org/10.48550/arxiv.2611.01181,no,yes
 13498,noticing,Can LLM Agents Be Forward-Deployed Engineers? Requirement Discovery and Delivery for Enterprise Text-to-SQL,2026,2611.03551,https://doi.org/10.48550/arxiv.2611.03551,no,no
 13550,noticing,"ELISA, a Requirements ELIcitation Smart Agent—Comparison of State-of-the-Art LLMs",2026,,https://doi.org/10.1145/3811924,no,no
 13551,noticing,Evaluating multi-LLM pipelines for early-stage software requirements elicitation: Empirical evidence from multi-LLM orchestration and human-centered evaluation,2026,,https://doi.org/10.1007/s10664-026-10981-6,no,no
@@ -310,7 +310,7 @@ id,topic,title,year,arxiv,doi,is_review,full_text_opened
 6605,carrying on,Using Copilot Agent Mode to Automate Library Migration: A Quantitative Assessment,2026,,https://doi.org/10.1145/3786167.3788411,no,no
 6612,carrying on,WhatsCode: Large-Scale GenAI Deployment for Developer Efficiency at WhatsApp,2026,,https://doi.org/10.1145/3786583.3786877,no,yes
 6615,carrying on,“TODO: Fix the Mess Gemini Created”: Towards Understanding GenAI-Induced Self-Admitted Technical Debt,2026,,https://doi.org/10.1145/3794915.3795777,no,no
-6624,carrying on,AI IDEs or Autonomous Agents? Measuring the Impact of Coding Agents on Software Development,2026,,https://doi.org/10.1145/3793302.3793589,no,no
+6624,carrying on,AI IDEs or Autonomous Agents? Measuring the Impact of Coding Agents on Software Development,2026,,https://doi.org/10.1145/3793302.3793589,no,yes
 6630,carrying on,AgentForge: Execution-Grounded Multi-Agent LLM Framework for Autonomous Software Engineering,2026,2604.13120,https://doi.org/10.48550/arxiv.2604.13120,no,no
 6633,carrying on,An Empirical Study of Tests in Agentic Pull Requests,2026,,https://doi.org/10.1145/3793302.3793604,no,no
 6634,carrying on,An evaluation study of large language models for addressing code quality issues,2026,,https://doi.org/10.1007/s10664-026-10858-8,no,no
@@ -337,7 +337,7 @@ id,topic,title,year,arxiv,doi,is_review,full_text_opened
 7098,carrying on,"Agentic AI in the Software Development Lifecycle: Architecture, Empirical Evidence, and the Reshaping of Software Engineering",2026,2604.26275,https://doi.org/10.48550/arxiv.2604.26275,yes,no
 7111,carrying on,Theory Under Construction: Orchestrating Language Models for Research Software Where the Specification Evolves,2026,2604.27209,https://doi.org/10.48550/arxiv.2604.27209,no,no
 7249,carrying on,Toward Scalable and Self-Improving Large Language Model Agents,2026,,,no,no
-7359,carrying on,To What Extent Does Agent-generated Code Require Maintenance? An Empirical Study,2026,2605.06464,https://doi.org/10.48550/arxiv.2605.06464,no,no
+7359,carrying on,To What Extent Does Agent-generated Code Require Maintenance? An Empirical Study,2026,2605.06464,https://doi.org/10.48550/arxiv.2605.06464,no,yes
 7368,carrying on,An Empirical Study of Version-Control and Validation Workflows for Enterprise AI Systems,2026,,https://doi.org/10.1109/wocc69802.2026.11556187,no,no
 7370,carrying on,"Ask Early, Ask Late, Ask Right: When Does Clarification Timing Matter for Long-Horizon Agents?",2026,2605.07937,https://doi.org/10.48550/arxiv.2605.07937,no,no
 7454,carrying on,On Problems of Implicit Context Compression for Software Engineering Agents,2026,2605.11051,https://doi.org/10.48550/arxiv.2605.11051,no,no
@@ -360,7 +360,7 @@ id,topic,title,year,arxiv,doi,is_review,full_text_opened
 7803,carrying on,Behind EvoMap: Characterizing a Self-Evolving Agent-to-Agent Collaboration Network,2026,2605.25815,https://doi.org/10.48550/arxiv.2605.25815,no,no
 7807,carrying on,CODESKILL: Learning Self-Evolving Skills for Coding Agents,2026,2605.25430,https://doi.org/10.48550/arxiv.2605.25430,no,no
 7822,carrying on,SetupX: Can LLM Agents Learn from Past Failures in Functionality-Correct Code Repository Setup?,2026,2605.26186,https://doi.org/10.48550/arxiv.2605.26186,no,no
-7832,carrying on,Agentic Program Repair From Test Failures at Scale: A Neuro-Symbolic Approach With Static Analysis and Test Execution Feedback,2026,,https://doi.org/10.1109/tse.2026.3696849,no,no
+7832,carrying on,Agentic Program Repair From Test Failures at Scale: A Neuro-Symbolic Approach With Static Analysis and Test Execution Feedback,2026,,https://doi.org/10.1109/tse.2026.3696849,no,yes
 7850,carrying on,"MUSE-Autoskill: Self-Evolving Agents via Skill Creation, Memory, Management, and Evaluation",2026,2605.27366,https://doi.org/10.48550/arxiv.2605.27366,no,no
 7869,carrying on,Wily: High-Performance Complexity Gated-Feedback for AI Coding Agents,2026,,https://doi.org/10.1145/3786335.3813220,no,no
 7892,carrying on,T2J-BENCH: Benchmarking Coding Agents on Execution-Grounded PyTorch-to-JAX Repository Migration,2026,2605.29054,https://doi.org/10.48550/arxiv.2605.29054,no,no
@@ -387,7 +387,7 @@ id,topic,title,year,arxiv,doi,is_review,full_text_opened
 8469,carrying on,GenAI’s Hidden Cost: An Empirical Study Of AI‑Induced Technical Debt,2026,,,no,no
 8508,carrying on,The Role of Generative AI in the Software Development Life Cycle: A Systematic Literature Review,2026,,https://doi.org/10.59934/jaiea.v5i3.2431,yes,no
 8524,carrying on,Dissecting model behavior through agent trajectories,2026,2606.17454,https://doi.org/10.48550/arxiv.2606.17454,no,no
-8564,carrying on,StaminaBench: Stress-Testing Coding Agents over 100 Interaction Turns,2026,2606.19613,https://doi.org/10.48550/arxiv.2606.19613,no,no
+8564,carrying on,StaminaBench: Stress-Testing Coding Agents over 100 Interaction Turns,2026,2606.19613,https://doi.org/10.48550/arxiv.2606.19613,no,yes
 8570,carrying on,"Written by AI, Managed by AI: Semantic Space Control and Index Sickness Elimination Across 391 Consecutive Sessions",2026,2606.19121,https://doi.org/10.48550/arxiv.2606.19121,no,no
 8700,carrying on,Metis: Bridging Text and Code Memory for Self-Evolving Agents,2026,2606.24151,https://doi.org/10.48550/arxiv.2606.24151,no,no
 8709,carrying on,Augmentation with Dilution? A Large-Scale Empirical Study of Human Contributor Ecosystems After AI Coding Agent Adoption,2026,2606.26289,https://doi.org/10.48550/arxiv.2606.26289,no,no
@@ -413,13 +413,13 @@ id,topic,title,year,arxiv,doi,is_review,full_text_opened
 9171,carrying on,"AI Agent Pull Requests on GitHub: Frequency, Structure, and Merge Conflict Rates",2026,2607.04697,https://doi.org/10.48550/arxiv.2607.04697,no,no
 9180,carrying on,EdgeBench: Unveiling Scaling Laws of Learning from Real-World Environments,2026,2607.05155,https://doi.org/10.48550/arxiv.2607.05155,no,no
 9231,carrying on,Toward self-improving software engineering agents,2026,,,no,no
-9240,carrying on,"DeepSWE: Measuring Frontier Coding Agents on Original, Long-Horizon Engineering Tasks",2026,2607.07946,https://doi.org/10.48550/arxiv.2607.07946,no,no
+9240,carrying on,"DeepSWE: Measuring Frontier Coding Agents on Original, Long-Horizon Engineering Tasks",2026,2607.07946,https://doi.org/10.48550/arxiv.2607.07946,no,yes
 9245,carrying on,From Noisy Traces to Root Causes: Structural Trajectory Analysis and Causal Extraction for Agent Optimization,2026,2607.07702,https://doi.org/10.48550/arxiv.2607.07702,no,no
 9247,carrying on,PERFOPT-Bench: Evaluating Coding Agents on Software Performance Optimization,2026,2607.07744,https://doi.org/10.48550/arxiv.2607.07744,no,no
 9256,carrying on,The Blind Curator: How a Biased Judge Silently Disables Skill Retirement in Self-Evolving Agents,2026,2607.07436,https://doi.org/10.48550/arxiv.2607.07436,no,no
 9273,carrying on,From Prompts to Contracts: Harness Engineering for Auditable Enterprise LLM Agents,2026,2607.08028,https://doi.org/10.48550/arxiv.2607.08028,no,no
 9279,carrying on,Long-Horizon-Terminal-Bench: Testing the Limits of Agents on Long-Horizon Terminal Tasks with Dense Reward-Based Grading,2026,2607.08964,https://doi.org/10.48550/arxiv.2607.08964,no,no
-9293,carrying on,Do These Violent Delights Have Violent Ends? Measuring the Post-Merge Fate of Agentic Code,2026,2607.09902,https://doi.org/10.48550/arxiv.2607.09902,no,no
+9293,carrying on,Do These Violent Delights Have Violent Ends? Measuring the Post-Merge Fate of Agentic Code,2026,2607.09902,https://doi.org/10.48550/arxiv.2607.09902,no,yes
 9308,carrying on,"Failure By Design - AI-Industry The Probabilistic Deficit: Empirical Measurement of Technical Debt, Economic Opacity, and Cognitive Atrophy in LLM-Driven Workflows",2026,,https://doi.org/10.33774/coe-2026-p1fr0,yes,no
 9365,carrying on,"Harness Handbook: Making Evolving Agent Harnesses Readable,Navigable, and Editable",2026,2607.13285,https://doi.org/10.48550/arxiv.2607.13285,no,no
 9370,carrying on,MemoHarness: Agent Harnesses That Learn from Experience,2026,2607.14159,https://doi.org/10.48550/arxiv.2607.14159,no,no
@@ -456,7 +456,7 @@ id,topic,title,year,arxiv,doi,is_review,full_text_opened
 10123,carrying on,Ouroboros: A Self-Developing Frontier Coding Agent with Reviewed Core Evolution,2026,2608.08311,https://doi.org/10.48550/arxiv.2608.08311,no,yes
 10143,carrying on,Hierarchical Self-Improvement: A Framework for Task-Specific Evolvable Agent Harnesses,2026,2608.08466,https://doi.org/10.48550/arxiv.2608.08466,no,no
 10179,carrying on,"One Recipe, Many Harnesses: What Self-Evolution Encodes Across Languages and Models",2026,2608.10178,https://doi.org/10.48550/arxiv.2608.10178,no,no
-10213,carrying on,Persistent Recursive Worlds Enable Autonomous Software Evolution,2026,2608.10450,https://doi.org/10.48550/arxiv.2608.10450,no,no
+10213,carrying on,Persistent Recursive Worlds Enable Autonomous Software Evolution,2026,2608.10450,https://doi.org/10.48550/arxiv.2608.10450,no,yes
 10239,carrying on,Specification-first convergence with an AI coding agent: a case study of dismantling a core architectural invariant across 189 files in a 717k-line codebase with no test oracle and no human code review,2026,2608.12440,https://doi.org/10.21203/rs.3.rs-10800353/v1,no,no
 10266,carrying on,Agent Harnesses for GPU Kernel Optimization: A Taxonomy of Failure Modes and Design Implications,2026,,,no,no
 10270,carrying on,Demystifying Agent Skills: Why They Work-Until They Don't,2026,2608.14036,https://doi.org/10.48550/arxiv.2608.14036,no,no
@@ -512,7 +512,7 @@ id,topic,title,year,arxiv,doi,is_review,full_text_opened
 11545,carrying on,Predict Before You Modify: Learning Improvement Dynamics for Self-Evolving Agents,2026,2610.13991,https://doi.org/10.48550/arxiv.2610.13991,no,no
 11549,carrying on,"SRE-Marathon: A Continuous, Change-Driven Benchmark for Autonomous Site Reliability Agents",2026,2609.33023,https://doi.org/10.48550/arxiv.2609.33023,no,yes
 11572,carrying on,Opera: A Verbal Critic Framework for Long-horizon Coding Agents,2026,2609.33987,https://doi.org/10.48550/arxiv.2609.33987,no,no
-11646,carrying on,StateTape: Action-Conditioned Evidence Lifecycle Modeling for Long-Horizon Coding Agents,2026,2609.36319,https://doi.org/10.48550/arxiv.2609.36319,no,no
+11646,carrying on,StateTape: Action-Conditioned Evidence Lifecycle Modeling for Long-Horizon Coding Agents,2026,2609.36319,https://doi.org/10.48550/arxiv.2609.36319,no,yes
 11651,carrying on,Towards Certificate-Driven Software Porting: A Self-Improving Agentic Harness for Scientific Program Optimization,2026,2609.34069,https://doi.org/10.48550/arxiv.2609.34069,no,no
 11675,carrying on,AgentBug-Smith: Automatically Reproducing Real-World Harness Bugs in Agentic Systems,2026,2609.37864,https://doi.org/10.48550/arxiv.2609.37864,no,no
 11712,carrying on,EASE: Behavior-Adaptive Skill Curation for Self-Evolving Agents,2026,2609.36746,https://doi.org/10.48550/arxiv.2609.36746,no,no
@@ -550,7 +550,7 @@ id,topic,title,year,arxiv,doi,is_review,full_text_opened
 12304,carrying on,FeatX: Editing Software by Editing Features for Repository-Level Code Evolution,2026,,https://doi.org/10.1145/3832783.3834646,no,no
 12339,carrying on,RSIGym: A Flexible Environment for Recursive Self-Improvement,2026,2610.10310,https://doi.org/10.48550/arxiv.2610.10310,no,no
 12349,carrying on,SmellCC: A Tool for Automated Code Smells Remediation,2026,,https://doi.org/10.1145/3832783.3834611,no,no
-12357,carrying on,TheBotCompany: Self-Organizing Multi-agent Systems for Continuous Software Development,2026,,https://doi.org/10.1145/3832783.3834358,no,no
+12357,carrying on,TheBotCompany: Self-Organizing Multi-agent Systems for Continuous Software Development,2026,,https://doi.org/10.1145/3832783.3834358,no,yes
 12362,carrying on,Understanding the Code and Architectural Smells Generated by LLMs and Autonomous Agents,2026,,https://doi.org/10.1145/3832783.3834413,no,no
 12368,carrying on,When Sub-Agents Work in Parallel: The Promises and Pitfalls of Dynamic Concurrency in Long-Horizon Coding Tasks,2026,2610.10263,https://doi.org/10.48550/arxiv.2610.10263,no,no
 12373,carrying on,AgentEvolver: System-Wide Self-Evolution Through Task Execution,2026,2610.11613,https://doi.org/10.48550/arxiv.2610.11613,no,no

@@ -41,10 +41,10 @@ noticing,Developer Interaction Patterns with Proactive AI,2601.10253,no,no,no
 noticing,"Turning Intent into Specifications: A Benchmark and an Interactive User-Assistant Agent (SpecBench, Buddy)",2606.20585,no,no,no
 noticing,InteractWeb-Bench: Can Multimodal Agent Escape Blind Execution in Interactive Website Generation?,2604.27419,yes,yes,yes
 noticing,Ambig-SWE,2502.13069,yes,yes,yes
-noticing,LLM-Based Discovery of Latent Requirements from Stakeholder Conversations (LENS),2606.25867,no,no,no
+noticing,LLM-Based Discovery of Latent Requirements from Stakeholder Conversations (LENS),2606.25867,yes,yes,yes
 noticing,LLMREI: automating requirements elicitation interviews,2507.02564,no,no,no
 noticing,Characterizing Visual Accessibility Issues in AI Developer Tools,2608.05116,yes,no,no
-noticing,TheBotCompany,2603.25928,no,no,no
+noticing,TheBotCompany,2603.25928,yes,yes,no
 noticing,WebsiteBench,2612.39766,yes,yes,no
 noticing,SWE-Recreation: Benchmarking Coding Agents for Software Recreation,2611.26311,no,no,no
 noticing,ICAE-Bench,2607.21217,yes,yes,yes
@@ -106,7 +106,6 @@ carrying on,The Kitchen Loop: User-Spec-Driven Development for a Self-Evolving C
 carrying on,Built on Broken Assumptions (BOBA): Why Coding Agents Cannot Be Left Alone (BOBA-Bench),2611.02207,no,no,no
 carrying on,Self-Authored Verification Is Unreliable in Heuristic Self-Improving Agents (SEAL),2607.24300,no,no,no
 carrying on,SpecBench: Measuring Reward Hacking in Long-Horizon Coding Agents,2605.21384,yes,yes,no
-carrying on,SlopCodeBench: Benchmarking How Coding Agents Degrade Over Long-Horizon Iterative Tasks,2603.24755,yes,yes,yes
 carrying on,Quantifying Overclaiming Propensity in Frontier LLM Agents (OverclaimBench),2609.20812,no,no,no
 carrying on,Characterizing and Detecting Unfaithful Work Reports by Coding Agents,2611.25760,yes,yes,no
 carrying on,Opinion: Coding-Agent Benchmarks Should Match Their Users' Task Flows,2610.09633,yes,yes,no
@@ -117,20 +116,17 @@ carrying on,Automating Feature Flag Cleanup at Scale with Multi-Agent LLM System
 carrying on,Who Finishes the Job? Follow-Up Fixes and Commit Authorship on AI Coding Agent Pull Requests,2609.26847,yes,yes,yes
 carrying on,Understanding the (In)Security of Vibe-Coded Applications,2606.23130,yes,no,no
 carrying on,What Are They Doing?! A Commit-Level Study of Hyperactive AI-Augmented Developers,2612.34896,yes,yes,yes
-carrying on,Mining Architectural Quality Under Agentic AI Adoption,2606.13298,no,no,no
+carrying on,Mining Architectural Quality Under Agentic AI Adoption,2606.13298,yes,no,no
 carrying on,Speed at the Cost of Quality (Cursor adoption),2511.04427,no,no,no
-carrying on,What Breaks When LLMs Code?,2605.30777,no,no,no
+carrying on,What Breaks When LLMs Code?,2605.30777,yes,yes,no
 carrying on,"Who Approved This? Coding Agents, Human Accounts, and Merge-Gate Evidence at a Fintech Startup",2610.28683,no,no,no
 carrying on,The Agent Incident Registry,2609.11030,no,no,no
 carrying on,Adoption and Impact of Command-Line AI Coding Agents (Microsoft),2607.01418,no,no,no
-carrying on,ViBench 2.0,2611.05620,yes,yes,yes
 carrying on,MirrorCode,2606.30182,yes,yes,yes
 carrying on,Multi-step SWE,2611.07166,yes,yes,yes
-carrying on,BOBA-Bench,2611.02207,no,no,no
 carrying on,FeatureArc,2610.37434,no,no,no
 carrying on,ProductWebBench: Evaluating Website Continuity Beyond Task Completion,2610.31118,yes,yes,yes
 carrying on,LoopsBench,2608.00267,yes,yes,yes
-carrying on,TheBotCompany,2603.25928,no,no,no
-carrying on,WebsiteBench,2612.39766,yes,yes,no
+carrying on,TheBotCompany,2603.25928,yes,yes,yes
 carrying on,CodeClash: Benchmarking Goal-Oriented Software Engineering,2511.00839,no,no,no
 carrying on,EvoWeb,2610.16402,yes,yes,yes
