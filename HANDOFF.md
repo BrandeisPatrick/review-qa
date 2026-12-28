@@ -1,6 +1,6 @@
 # Handoff
 
-28 December 2026, 06:22 UTC. Branch: `plan-prep`.
+28 December 2026, 20:46 UTC. Branch: `plan-prep`.
 
 ## Where we are
 - The report (how far agents get, from finding a bug to carrying a product on) is finished and with the owner, on a private page. Two fresh reviewers backed it; one rival study was added afterwards. No person has checked its numbers.
@@ -22,9 +22,12 @@ Wait for the owner, who reviews the research decisions of 28 December again (see
 - arXiv's search service refused most requests, and ACM, IEEE, Scopus and Web of Science were not searched. A close review, PeerJ CS-3695, could not be opened.
 - Claude did all the reading. Digits were mostly copied well; meanings were often wrong.
 
+## What exists only on a temporary machine
+Downloaded papers and abstracts. Both can be fetched again.
+
 ## What still runs
 Nothing. The lock check runs on each push and costs nothing.
 
 ## Access, by name only
-- The report and the reading notes: private pages of the owner. Ask them.
+- The report, the reading notes behind it, the checkpoint overview and the first plan with its notes: private pages of the owner. Ask them.
 - GitHub: this repository. Nothing else is needed.

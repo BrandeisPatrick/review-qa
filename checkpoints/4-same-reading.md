@@ -11,7 +11,7 @@ Yes, after one question is reworded. Claude does worse than either person.
 ## Test
 1. Before seeing the proof questions, each reader names five studies they find convincing and five they find weak, from anywhere. The other reader then scores them.
 2. Each says for every proof question whether a claim can do without it.
-3. Both sort 100 random abstracts: 50 we kept and 50 near misses, that is rejected records whose abstract names agents, software and the topic. Relevant? Success claim?
+3. Both sort 100 random abstracts: 50 we kept and 50 near misses, that is records from `work/wide-search/all_records.csv` left out by title or abstract, whose abstract names agents, software and the topic. Relevant? Success claim?
 4. Both answer the proof questions for 30 studies that were already read here.
 
 ## Pass rule
