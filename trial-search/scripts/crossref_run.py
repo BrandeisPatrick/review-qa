@@ -1,6 +1,6 @@
 import sys,time,urllib.parse,urllib.request,json,re,html,os
 sys.path.insert(0,os.path.dirname(os.path.abspath(__file__)))
-UA="Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Safari/537.36"
+UA="literature-search-script/1.0"  # generic client name; the runs of 28 Dec 2026 wrongly sent a browser name
 Q=dict(F=["GUI testing large language model agent","mobile app testing LLM bug detection","web application testing autonomous agent LLM","exploratory testing multimodal agent defects user interface","test automation generative AI user interface"],
        U=["usability evaluation large language model user interface","heuristic evaluation LLM usability issues","simulated users LLM agents usability testing","synthetic participants user experience testing GPT","accessibility issues detection LLM mobile app","dark patterns detection large language model user interface"])
 def get(u):

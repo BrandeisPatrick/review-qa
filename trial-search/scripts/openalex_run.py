@@ -1,7 +1,7 @@
 import sys,time,urllib.parse,urllib.request,json
 sys.path.insert(0,sys.argv[0].rsplit('/',1)[0]); import strings
 LEGS=[int(x) for x in __import__('os').environ.get('LEGS','').split(',') if x]
-UA="Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Safari/537.36"
+UA="literature-search-script/1.0"  # generic client name; the runs of 28 Dec 2026 wrongly sent a browser name
 def q(v,kind):
     f=lambda ts:'('+' OR '.join(f'"{t}"' if (' ' in t or '-' in t) else t for t in strings.stemmed(ts))+')'
     legs=['('+' AND '.join(f(b) for b in leg)+')' for i,leg in enumerate(getattr(strings,v)[kind]) if i in LEGS or not LEGS]

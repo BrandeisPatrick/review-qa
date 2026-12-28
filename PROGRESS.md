@@ -1,0 +1,30 @@
+# Progress
+
+Last update: 28 December 2026, 05:45 UTC.
+
+**Now:** the report is written. Two reviewers are checking the corrected version.
+**Launched:** nothing. No experiment, no paid run, no rental, no contact with people.
+**Next:** fix what the reviewers still find, then deliver the report to the owner.
+**Waiting for the owner:** the open decisions in `PLAN.md`.
+
+| Part | State |
+|---|---|
+| Trial search for the earlier, narrower plan | done |
+| Wide search for the seven steps | done: 17,926 hits, 16,070 after removing doubles |
+| Title screening | done: 12,493 read, 4,476 kept |
+| Abstract screening | done: 4,069 read, 2,747 kept; 407 kept titles had no abstract |
+| Second reading of samples (also by Claude) | done: same decision on 86% of 320 titles and 90% of 300 abstracts |
+| Reading | 1,061 sources logged: 447 in full, 171 in part, 367 by abstract, 76 not opened |
+| Report | written; cites 90 sources |
+| First review | done: both reviewers said no. Digits were copied well; several meanings were wrong and some contrary results were missing |
+| Corrections | done |
+| Second review | running |
+| Check of key numbers by a person | not started |
+
+## Could not be opened
+PeerJ CS-3695 (a close review on testing through the screen), the data package of arXiv 2411.00634, and several paywalled papers. A person with access should read the first one.
+
+## If you pick this up
+1. Ask the owner for the private report and the reading notes.
+2. Look at `evidence/cited_sources.csv`: it says for each cited source where its number stands and who has a stake.
+3. Continue at "Next" above.

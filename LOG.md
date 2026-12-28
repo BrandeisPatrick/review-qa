@@ -30,3 +30,10 @@
 
 - 02:55 UTC. Fourth check: both critics back the plan. Same scores from both, out of 5: new 3, sound 4, clear 4, fit 4. Both are Claude, so this is not an outside opinion.
 - 02:55 UTC. Plan delivered to the owner as a private page. The hourly check is turned off. Work stops here until the owner approves the goal in their own words. No goal is locked, no experiment run, nothing rented or spent.
+
+- 04:57 to 05:05 UTC. The owner changed the aim: no paper plan for now, but a report on how far agents get from finding a bug to carrying a product on. The earlier plan is parked. The hourly check was turned on again.
+- 05:05 to 05:35 UTC. Wide search and screening, then reading by step. Counts are in `wide-search/README.md` and `PROGRESS.md`.
+- About 05:35 UTC. First full draft of the report. Two fresh reviewers (a builder's view and a researcher's view, both Claude) said no. About 170 numbers were compared with the papers: nearly all digits were right, but several meanings were wrong. Examples: an average shown as a best result; a label "4,068 bugs" where the test used 684; a rule "stop after three repair rounds" that had no source; results that pointed the other way left out.
+- 05:43 UTC. All of these corrected, five missed papers read in full and added. Second review started.
+- Slip: the search scripts sent a browser's name to arXiv and OpenAlex instead of an honest client name. Corrected in the copies here; found only afterwards.
+- 05:45 UTC. The owner asked for the plan, instructions and progress to be kept here so that any agent can take over, and for nothing to be launched. Added `AGENTS.md`, `PLAN.md`, `PROGRESS.md`, the wide search and the source lists.

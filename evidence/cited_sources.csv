@@ -1,0 +1,91 @@
+key,title,date,url,step_group,authors_from,stake,claude,read,where_the_number_stands
+gui,SWE-sweep-GUI,Dec 2026,https://arxiv.org/abs/2612.23840,Find,"Tsinghua, Einsia.AI and others",Outside,tested,full,"Table 2: 302 of 2,312. Table 3: 1, 6 and 22 of 24"
+guitar,GUITAR-Bench,Nov 2026,https://arxiv.org/abs/2611.35635,Find,Hong Kong universities,Outside,tested,full,Table 1: 69 of 95
+guitest,GUITestScape,Oct 2026,https://arxiv.org/abs/2605.29532,Find,"Beijing Jiaotong University, Huawei",Own,tested and judge,full,"Table 2; reach 94%, trigger 86%, notice 51%"
+sweeper,SWEeper-Bench,Oct 2026,https://arxiv.org/abs/2610.14096,Find,Princeton,Outside,tested,full,"Table 2, Fig 7, Table 4"
+sweep,SWE-sweep,Nov 2026,https://arxiv.org/abs/2611.35250,Find,"Meta, Harvard, Stanford",Stake,tested and judge,full,Tables 4 and 7
+orca,ORCA-bench,Sep 2026,https://arxiv.org/abs/2607.28545,Explain,"Traversal, Cornell Tech",Stake,tested,full,"Fig 1, section 5"
+autodiag,"Auto-Diagnose, Google",Apr 2026,https://arxiv.org/abs/2604.12108,Explain,Google,Own,,full,Table 1: 64 of 71
+swt,Multi-SWT-Bench,Sep 2026,https://arxiv.org/abs/2609.34752,Explain,"Kyushu University, Illinois",Outside,tested,full,Fig 1
+rebench,SWE-rebench final leaderboard,Dec 2026,https://swe-rebench.com/,Fix,Nebius,Stake,tested,full,Leaderboard page
+private,Real-SWE 1.1,Oct 2026,https://realswe.withspecific.com,Fix,Specific Labs,Stake,tested,full,Leaderboard page
+eon,Repairing failing tests at Eon,Dec 2026,https://arxiv.org/abs/2612.14604,Fix,Eon,Own,tested,full,186 of 280 merged
+good,GoodCodeBench,Dec 2026,https://arxiv.org/abs/2612.07307,Check,"Peking University, Microsoft",Stake,tested and judge,full,Table 2; 48.1% of test-passing changes fail review
+metr,METR: would maintainers merge it?,Mar 2026,https://metr.org/notes/2026-03-10-many-swe-bench-passing-prs-would-not-be-merged-into-main,Check,"METR, non-profit",Outside,tested,full,"296 passing patches, four maintainers"
+boba,BOBA-Bench,Nov 2026,https://arxiv.org/abs/2611.02207,Check,Amazon,Stake,tested,full,"Fig 1, App. C.1 and F.6.4"
+rethink,Rethinking Verification in Agent Harnesses,Oct 2026,https://arxiv.org/abs/2610.34577,Check,"Cornell, Alibaba; tests Alibaba’s models",Stake,,full,Tables 2 and 3
+crbug,CRBugBench,Oct 2026,https://arxiv.org/abs/2610.13668,Check,"Carnegie Mellon, Microsoft",Stake,tested and judge,full,Table 1
+crv2,CR-Bench-v2,Nov 2026,https://arxiv.org/abs/2611.02566,Check,Nutanix,Stake,judge,full,"Section 5.2, Table 7"
+effort,More Effort or a Different Model?,Dec 2026,https://arxiv.org/abs/2611.33639,Check,"Trust My Bot, Roblox",Stake,tested,full,Table 1
+reports,Unfaithful Work Reports,Nov 2026,https://arxiv.org/abs/2611.25760,Check,"Peking University, Microsoft",Stake,,full,162 of 435 reports
+refactor,SWE Refactor Bench,Aug 2026,https://arxiv.org/abs/2608.23564,Check,"Tsinghua, Einsia.AI",Outside,tested and judge,full,Tables 2 and 3; 60 of 88 broken
+spec,SpecBench,Sep 2026,https://arxiv.org/abs/2605.21384,Check,Weco AI,Stake,tested,full,Section 3
+tddev,TDDev,Sep 2026,https://arxiv.org/abs/2605.17242,Check,Chinese University of Hong Kong and others,Own,tested and judge,full,"Table 6, section 4.5.2"
+stamina,StaminaBench,Jun 2026,https://arxiv.org/abs/2606.19613,Check,Amazon,Stake,,full,Table 11
+foresight,Foresight-SWE,Oct 2026,https://arxiv.org/abs/2611.01181,Notice,"New York University, Princeton, Stanford",Outside,tested,full,Table 2
+genie,GenieWizard,2025,https://doi.org/10.1145/3706598.3714327,Notice,Stanford and others,Own,,full,"Section 5.3, authors’ manuscript"
+esem,Missing elements in requirements,Oct 2026,https://doi.org/10.4230/LIPIcs.ESEM.2026.82,Notice,The method’s makers,Own,tested,full,Tables 3 to 5
+mnm,Make no mistakes,Dec 2026,https://arxiv.org/abs/2612.11474,Notice,The General Intelligence Company,Own,tested,full,Results
+amazon,"Forecasting 1,543 product changes",Dec 2026,https://arxiv.org/abs/2612.02894,Notice,"Amazon, Berkeley",Own,,part,Section 5.5
+agentx,"AgentX, Kuaishou",Jun 2026,https://arxiv.org/abs/2606.26859,Notice,Kuaishou,Own,,part,Tables 5 and 8
+ahe,AHE-Beta,Nov 2026,https://arxiv.org/abs/2611.24924,Notice,Fudan University and others,Own,,full,"Section 4.2, Table 1"
+clar,SWE-Clar,Oct 2026,https://arxiv.org/abs/2610.31854,Notice,Upwork and universities,Stake,tested,full,"Table 2, section 3.3"
+vib,"ViBench 2.0, Replit",Nov 2026,https://arxiv.org/abs/2611.05620,Build,Replit,Stake,tested and judge,full,Table 1
+pbp,ProgramBench Pro,Dec 2026,https://arxiv.org/abs/2612.33947,Build,"Tsinghua, Einsia.AI and others",Outside,tested,full,"Table 1, section 3.3.4"
+wsb,WebsiteBench,Dec 2026,https://arxiv.org/abs/2612.39766,Build,"Waterloo, British Columbia, Google and others",Stake,tested,full,"Table 2, section 6.3"
+z2r,Zero2Repo,Dec 2026,https://arxiv.org/abs/2609.38269,Build,"Gradient, McGill and others",Outside,tested,full,Tables 2 and 3
+vals,Vibe Code Bench 1-100 v1.1,Dec 2026,https://www.vals.ai/benchmarks/vcb-1-100-v1-1,Carry on,Vals AI,Stake,tested and judge,full,Results page
+journey,"SWE-Journey, Tencent",Oct 2026,https://arxiv.org/abs/2610.11559,Carry on,Tencent,Stake,tested,full,Table 2
+mstep,Multi-step SWE,Nov 2026,https://arxiv.org/abs/2611.07166,Carry on,Klavis AI,Stake,tested,full,"Table 5, section 3.3"
+slop,"SlopCodeBench, October re-run",Oct 2026,https://github.com/humanlayer/advanced-context-engineering-for-coding-agents/blob/main/benchmarking-new-models-on-slop-code-bench.md,Carry on,HumanLayer re-run of a university test,Stake,tested,full,Update page
+chain,ChainSWE,2026,https://doi.org/10.18653/2026.emnlp-main.371,Carry on,Georgia Tech and others,Outside,tested,full,Table 3
+deeppro,DeepSWE-Pro,Dec 2026,https://arxiv.org/abs/2612.37611,Carry on,"InfiX.ai, Hong Kong Polytechnic",Outside,tested,full,Fig 4 and 5
+rsi,RSIBench,Dec 2026,https://arxiv.org/abs/2612.41450,Harness,"Waterloo, British Columbia, Google and others",Stake,tested,full,Sections 4.1 and 4.5
+ai2,Rethinking Harness Evolution,Oct 2026,https://arxiv.org/abs/2607.12227,Harness,"Allen Institute for AI, University of Washington",Outside,tested,full,Table 3
+rrsi,"RRSI, Google",Oct 2026,https://arxiv.org/abs/2609.24972,Harness,Google and universities,Own,tested,full,"Tables 3 and 6, App. E.1"
+e7,Harness or Model?,Sep 2026,https://arxiv.org/abs/2609.11987,Harness,evolutionID,Outside,tested,full,Set-up and cost
+tax,HarnessTax,Dec 2026,https://arxiv.org/abs/2612.05657,Harness,Berkeley,Outside,tested,full,Main results
+osw,"OSWorld 2.0 results, 27 Dec",Dec 2026,https://osworld-v2.xlang.ai,Act as user,University of Hong Kong,Outside,tested and judge,full,official-results.json
+relia,Reliability of Computer Use Agents,Apr 2026,https://arxiv.org/abs/2604.17849,Act as user,Simular,Stake,tested,full,Fig 1
+grade5,“Act Like a 5th Grader” Is Not Enough,Aug 2026,https://arxiv.org/abs/2608.30033,Act as user,University of Stavanger,Outside,,full,Table 3
+whatif,SWE-WhatIf,Nov 2026,https://arxiv.org/abs/2611.21095,Act as user,"KAIST, Carnegie Mellon, SkillBench",Own,tested and judge,full,Table 1
+auv,AUV-Bench,Sep 2026,https://arxiv.org/abs/2609.34854,Look,"Hong Kong universities, Alibaba",Stake,tested,full,Table 2
+proof,ScreenProof,Nov 2026,https://arxiv.org/abs/2611.10234,Look,OPPO,Own,tested,full,"Table 4, section 7"
+uxb,UXBench,Jun 2026,https://arxiv.org/abs/2606.16262,Look,Notre Dame and others,Outside,tested and judge,full,Tables 9 and 10
+guide,GUIDE,Sep 2026,https://arxiv.org/abs/2609.21285,Look,Purdue and others,Own,,part,Section 6.2
+pref,DesignPref,Nov 2025,https://arxiv.org/abs/2511.20513,Look,"Carnegie Mellon, Apple",Outside,,full,"Section 3.2, Table 1"
+harvard,Artificial Intelligence in the Firm,Dec 2026,https://fion.ac/jellyfish.pdf,In companies,Harvard; data from Jellyfish,Outside,,part,"Sections 4.3, 4.5, 5.2"
+sess,How Coding Agents Fail Their Users,Aug 2026,https://arxiv.org/abs/2605.29442,In companies,"Notre Dame, Vanderbilt, Google",Stake,tested and judge,full,Labelled breakdowns
+radar,"RADAR, Meta",Jun 2026,https://arxiv.org/abs/2605.30208,In companies,Meta,Own,,full,Table 4
+roblox,"AI code review, Roblox",Dec 2026,https://arxiv.org/abs/2612.17494,In companies,Roblox,Own,,full,Sections 2 and 6
+rust,"Moving an API to Rust, Anthropic",Nov 2026,https://www.anthropic.com/research/migrating-api-to-rust,In companies,Anthropic,Own,tested,full,Post
+cc,"Building a C compiler, Anthropic",Feb 2026,https://www.anthropic.com/engineering/building-c-compiler,In companies,Anthropic,Own,tested,full,Post
+regehr,"Fuzzing the C compiler, J. Regehr",Mar 2026,https://john.regehr.org/writing/claude_c_compiler.html,In companies,University of Utah,Outside,tested,full,Post
+cursor,"Scaling agents, Cursor",Jan 2026,https://cursor.com/blog/scaling-agents,In companies,Cursor,Own,,full,Post
+sig,Quality of FastRender,Feb 2026,https://www.softwareimprovementgroup.com/blog/quality-of-fastrender/,In companies,Software Improvement Group,Outside,,part,Post
+oai,"Harness engineering, OpenAI",Feb 2026,https://openai.com/index/harness-engineering/,In companies,OpenAI,Own,,full,Post
+sdm,"Software Factory, StrongDM",2026,https://factory.strongdm.ai,In companies,StrongDM,Own,,full,Principles page
+hl,"Why Software Factories Fail, HumanLayer",2026,https://github.com/humanlayer/advanced-context-engineering-for-coding-agents/blob/main/wsff.md,In companies,HumanLayer,Own,tested,full,Post
+hz,Horizon Labs report,Dec 2026,https://horizon-labs.ai/,In companies,Horizon Labs,Own,,full,Report and outside audit note
+itko,"51 students, 48 bugs, Itkonen and Mäntylä",2013,https://doi.org/10.1007/s10664-013-9266-8,History,University authors,Outside,,part,Table 5
+sapienz,"Sapienz, Facebook",2018,https://engineering.fb.com/2018/05/02/developer-tools/sapienz-intelligent-automated-software-testing-at-scale/,History,Facebook,Own,,full,Post
+fuzz,"OSS-Fuzz, Google",2023,https://google.github.io/oss-fuzz/,History,Google,Own,,full,Trophies
+sapfix,"SapFix, Facebook",2019,https://web.eecs.umich.edu/~weimerw/2022-481W/readings/SapFix-Automated-End-to-End-Repair-at-Scale-v2.pdf,History,Facebook,Own,,part,Table I
+ach,Test writing at Meta,2025,https://arxiv.org/abs/2501.12862,History,Meta,Own,,full,Table 4
+istqb,ISTQB tester syllabus 4.0.1,2024,https://istqb.org/wp-content/uploads/2024/11/ISTQB_CTFL_Syllabus_v4.0.1.pdf,Words,Standards body,Outside,,part,Sections 1.1.2 and 1.2.2
+swebok,SWEBOK 4.0a,2025,https://ieeecs-media.computer.org/media/education/swebok/swebok-v4.pdf,Words,IEEE Computer Society,Outside,,part,Chapters 7 and 12
+zen,Productivity-Verification Paradox (review of 193 studies),Dec 2026,https://doi.org/10.5281/zenodo.24736057,Reviews,"One author, not peer reviewed",Outside,,full,Whole text
+wang,Towards Autonomous Software Development,2026,https://rdi.berkeley.edu/assets/position-auto-sd.pdf,Reviews,"Berkeley, with authors at Cursor and Microsoft",Stake,,full,Section 4.1
+mapr,"Design decisions in agentic software engineering (mapping, 94 studies)",2026,https://doi.org/10.3390/electronics15215121,Reviews,MDPI journal,Outside,,full,Whole text
+evo,The Evolution of Quality Engineering,Aug 2026,https://doi.org/10.62226/ijarst20262763,Reviews,Small paid journal,Outside,,full,Whole text
+helpers,When Are Parallel Subagents Effective for Coding?,Nov 2026,https://arxiv.org/abs/2611.33893,Harness,Illinois,Outside,tested,full,Tables 3 and 4
+ouro,"Ouroboros, a self-developing harness",Aug 2026,https://arxiv.org/abs/2608.08311,Harness,"Moscow State University, Skoltech and others",Own,tested,full,"Tables 2 and 4, section 7"
+clib,CLI-Tool-Bench,Jul 2026,https://arxiv.org/abs/2604.06742,Build,"Harbin, Singapore Management University and others",Outside,tested,full,"Table II, section V-A"
+suite,TestSuiteBench,Oct 2026,https://arxiv.org/abs/2610.13065,Check,"ETH Zurich, LogicStar",Stake,tested,full,Tables 2 and 5
+access,Accessibility of 90 AI-built sites,Nov 2026,https://arxiv.org/abs/2611.29822,Look,"California Irvine, Dhaka",Outside,tested,full,"Section 4.2, Tables 6 and 9"
+ceg,CEGame-Bench,Nov 2026,https://arxiv.org/abs/2610.26098,Check,Chinese universities,Own,tested and judge,full,Table 4
+uge,User-Guided Evolution,Nov 2026,https://arxiv.org/abs/2611.37765,Notice,"Siemens, Saarland University",Own,,full,Tables 2 and 3
+genesis,EvoX Genesis,Nov 2026,https://arxiv.org/abs/2608.10450,Carry on,Hong Kong Polytechnic University,Own,,full,Sections 4.2 and 4.3
+selfh,Self-Harness,Aug 2026,https://arxiv.org/abs/2606.09498,Harness,Shanghai AI Laboratory,Own,,full,Table 1
+distort,Distorted Perspectives of LLM-Simulated Preferences,May 2026,https://arxiv.org/abs/2605.18311,Act as user,"UXtweak, a user-research company",Stake,,full,Sections 5.1 and 5.2
+trust,Trustworthiness of Coding Agents (survey of 344 studies),Dec 2026,https://arxiv.org/abs/2612.11858,Reviews,"Harbin, Fudan and others",Outside,,full,"Table 4, section 4.2"

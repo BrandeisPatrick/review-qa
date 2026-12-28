@@ -1,6 +1,6 @@
 import sys,time,urllib.parse,urllib.request,json,xml.etree.ElementTree as ET,importlib
 sys.path.insert(0,sys.argv[0].rsplit('/',1)[0]); import strings
-UA="Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Safari/537.36"
+UA="literature-search-script/1.0"  # generic client name; the runs of 28 Dec 2026 wrongly sent a browser name
 ns={'a':'http://www.w3.org/2005/Atom','o':'http://a9.com/-/spec/opensearch/1.1/','x':'http://arxiv.org/schemas/atom'}
 def q(v,kind,leg=0,part=0,nparts=1):
     bs=[strings.stemmed(b) for b in getattr(strings,v)[kind][leg]]; bs[0]=bs[0][part::nparts]
