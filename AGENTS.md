@@ -2,7 +2,7 @@
 
 Read this, then `HANDOFF.md`, `plan/GOAL.md` and the page of the checkpoint you work on. Each fact stands in one place only: link to it, don't copy it.
 
-The owner's research skill, `.claude/skills/research/SKILL.md`, says how a project runs from idea to paper. Follow it. It asks for private repositories by default; the owner chose to make this one public.
+The owner's research skill, `.claude/skills/research/SKILL.md`, says how a project runs from idea to paper. Follow it; where it and this page differ, this page wins. It asks for private repositories by default; the owner chose to make this one public.
 
 ## Drift rules
 1. Only the owner changes the question, the words that define it, a pass rule, the data that counts, or the budget.
@@ -11,7 +11,7 @@ The owner's research skill, `.claude/skills/research/SKILL.md`, says how a proje
 4. Reread `plan/GOAL.md` before each checkpoint.
 5. At each checkpoint a fresh agent sees only `plan/GOAL.md` and that checkpoint's page with its result. It answers: does this still answer the question? Was a question, rule, data set or budget changed on the way? Then it writes go, change or stop. The agent that did the work never judges it. Because the judge sees nothing else, the result must state every earlier change that affects it, such as a dropped question.
 6. After each checkpoint a fresh agent takes over from this repository alone. If it can't, the handoff is repaired before anything else.
-7. Once the owner approves a page, lock it: run `python3 .github/check_locks.py lock <page>` and commit the line it adds to `plan/locks.txt`. On checkpoint pages only the part above "Result" is locked.
+7. Once the owner approves a page, lock it: run `python3 .github/check_locks.py lock <page>` and commit the line it adds to `plan/locks.txt`. On checkpoint pages only the part above "Result" is locked, so change the Status line before locking and write progress under Result.
 8. The check runs free on every push and flags edits to locked pages and to old log entries. It flags, it can't prevent, and it can't tell who wrote an acceptance. A flag is cleared only by the owner's yes, noted at the end of `log/decisions.md` on a line of its own that starts with `ACCEPTED BY OWNER <commit>`.
 
 ## Ask the owner first, each time
@@ -36,7 +36,7 @@ Reading, searching, taking notes and correcting mistakes need no yes, within wha
 Two fresh reviewers check it. They get the question and the work, not your opinion. Fix what is valid, say why you rejected the rest, and let them look again.
 
 ## Privacy
-This repository is public. Keep out: passwords and keys, the owner's personal details, answers and ratings, their other projects, private notes, reviewers' notes, and the report until the owner agrees to publish it. There is one repository per project; private files go to the private Hugging Face dataset named in `HANDOFF.md`, which stays private.
+This repository is public. Keep out: passwords and keys, the owner's personal details, answers and ratings, their other projects, private notes, reviewers' full notes (a short summary in the log is fine), and the report until the owner agrees to publish it. There is one repository per project; private files go to the private Hugging Face dataset named in `HANDOFF.md`, which stays private.
 
 ## Layout
 Every research repository of the owner has the same layout, shown in the skill. No folders inside `plan/`, `checkpoints/`, `log/` or `paper/`. Old drafts are deleted, not kept beside the current page; the git history has them.

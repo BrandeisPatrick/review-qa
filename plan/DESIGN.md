@@ -9,9 +9,9 @@ Counts only if the owner chooses the paper. The question, the words and the proo
 | 1 | [Has someone already answered it?](../checkpoints/1-still-open.md) | no | week 2 |
 | 2 | [Can our questions tell good proof from bad?](../checkpoints/2-fair-questions.md) | no | week 2 |
 | 3 | [Are there enough studies, and do we find them?](../checkpoints/3-enough-studies.md) | no | week 2 |
-| 4 | [Do two people see the same thing in a study?](../checkpoints/4-same-reading.md) | two readers | week 6 |
+| 4 | [Do two people see the same thing in a study?](../checkpoints/4-same-reading.md) | two readers, third person | week 6 |
 | Lock | the owner approves the shuffled list of unread success claims and, if a proof question was reworded or dropped, a new version of `GOAL.md` | the owner | |
-| 5 | [Do the claims have proof?](../checkpoints/5-main-result.md) | two readers | week 10 |
+| 5 | [Do the claims have proof?](../checkpoints/5-main-result.md) | two readers, third person | week 10 |
 | 6 | [Is it still true on the day we send it?](../checkpoints/6-still-true.md) | no | week 14 |
 | Send | the owner says yes to the finished text | the owner | |
 

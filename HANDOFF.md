@@ -1,10 +1,10 @@
 # Handoff
 
-28 December 2026, 21:06 UTC. Branch: `plan-prep`, the default branch.
+28 December 2026, 21:10 UTC. Branch: `plan-prep`, the default branch.
 
 ## Where we are
-- **The report is finished** and with the owner, not public: how far agents get, from finding a bug to carrying a product on. It cites 93 sources. Two fresh reviewers backed it; one rival study was added afterwards. No person has checked its numbers.
-- **A narrow review paper is only proposed.** Its question is in `plan/GOAL.md`, its six checkpoints are in `checkpoints/`. Two critics back them. None has started.
+- **The report is finished** and with the owner, not public: how far agents get, from finding a bug to carrying a product on. It cites 93 sources. Two fresh reviewers (both Claude) backed it; one rival study was added afterwards. No person has checked its numbers.
+- **A narrow review paper is only proposed.** Its question is in `plan/GOAL.md`, its six checkpoints are in `checkpoints/`. Two critics (both Claude) back them. None has started.
 - Nothing is locked, launched or spent.
 - Proof: `log/journal.md` says what was done, `log/runs.md` what was run, `work/data_list.csv` where every file is.
 
@@ -40,6 +40,6 @@ Nothing. The check for locked pages runs on each push and is free.
 
 ## Access needed, by name only
 - GitHub: write access to this repository.
-- Hugging Face: read access to the private dataset `review-qa-private` in the owner's account. It holds the report, the reading notes, the reviews and the search records with abstracts.
+- Hugging Face: read access to the private dataset `BrandeisPatrick/review-qa-private`, and write access if private files are to be added. It holds the report, the reading notes, the reviews and the search records with abstracts.
 - The owner's private pages show the same report, notes and checkpoint overview. Not needed for the work.
 - No Runpod, no paid interface, no other key.

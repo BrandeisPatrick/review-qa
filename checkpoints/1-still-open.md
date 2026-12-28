@@ -9,10 +9,10 @@ Is the question in `plan/GOAL.md` still open for at least one of its two topics?
 Both topics are free.
 
 ## Test
-Read every review our search kept on the two topics (43, marked `is_review` in `work/first-looks/pool_two_topics.csv`), plus every review with step 5 or 7 in `work/evidence/all_sources.csv`, plus arXiv 2612.11858, and search for newer ones. If a review can't be opened and its abstract suggests that it might take a topic, ask the owner for access before deciding.
+Read every review our search kept on the two topics (43, marked `is_review` in `work/first-looks/pool_two_topics.csv`), plus every review with step 5 or 7 in `work/evidence/all_sources.csv` (a review is a paper whose main data are other papers; list the chosen ones under Result), plus arXiv 2612.11858, and search for newer ones. If a review can't be opened and its abstract suggests that it might take a topic, ask the owner for access before deciding.
 
 ## Pass rule
-A review has taken a topic if it covers the topic and judges the proof study by study, unless more than half of our relevant studies on that topic, judged by abstract, are newer than its search.
+A review has taken a topic if it covers the topic and judges the proof study by study, unless more than half of our relevant studies on that topic are newer than its search. For this rule the relevant studies are the topic's rows in `work/first-looks/pool_two_topics.csv` that are not reviews, judged by abstract with the words of `plan/GOAL.md`.
 - **Go:** at least one topic is free.
 - **Change:** one is taken; it is dropped.
 - **Stop:** both are taken.

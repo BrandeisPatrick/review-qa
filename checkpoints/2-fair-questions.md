@@ -9,7 +9,7 @@ Do the proof questions in `plan/GOAL.md` separate strong studies from weak ones?
 Some known studies pass all three questions, most don't.
 
 ## Test
-For each topic, take the studies marked "Read in full" in `work/evidence/all_sources.csv` (step 5 is noticing, step 7 carrying on). Leave out reviews and those that aren't relevant by `plan/GOAL.md`. Shuffle the rest with seed 20261228, take the first 20 and answer the three questions. If fewer than 20 are left, ask the owner.
+For each topic, take the studies marked "Read in full" in `work/evidence/all_sources.csv` (step 5 is noticing, step 7 carrying on). Leave out reviews (papers whose main data are other papers) and those that aren't relevant by `plan/GOAL.md`. Shuffle the rest with seed 20261228, take the first 20 and answer the three questions. If fewer than 20 are left, ask the owner.
 
 ## Pass rule
 Each topic is judged alone. Look at "stop" first.
