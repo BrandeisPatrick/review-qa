@@ -19,3 +19,9 @@
 - Correction: the entry timed "02:00 Twelve parallel reading and search tasks started" has a wrong time. It was about 01:42.
 - 02:36 UTC. A fresh checker compared about 60 study figures in the draft plan with the papers. One was wrong: the best single panel in arXiv 2612.36825 found 21 of 60, not 15 (15 is one agent repeated). Several table labels did not say when a tool was the authors' own. All fixed. The results table now shows every fully read study that prints a share for both sides, not a selection.
 - 02:36 UTC. Two independent critics started. They see only the draft goal and the plan.
+
+- 02:48 UTC. First review round. Both critics said "back after fixes". They are fresh Claude sessions, so not independent of Claude. Shared critical points: say on page one that a firm answer is unlikely; the rule for "not better" was unsound; results for one average person were missing from the table; the human check was too weak; too many papers may stay closed. I checked their factual claims in the papers and they were right.
+- Changes: new rule based on one vote per problem list and an exact range for the middle gain; success no longer counts side questions as the answer; the owner grades 8 studies and checks key numbers; a stop rule for closed papers. Two entries in the map of studies were wrong and are corrected.
+- Free copies: an open index lists a legal free copy for 20 of the 26 kept trial papers, not only the 6 on arXiv.
+- Tried on the 20 studies read so far, the new rule gives no job a verdict.
+- 02:48 UTC. Second review round started.
