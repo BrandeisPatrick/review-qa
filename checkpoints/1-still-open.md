@@ -1,0 +1,30 @@
+# Checkpoint 1: has someone already answered it?
+
+**Status: proposed.** Needs: agent only, reading only.
+
+## Question
+Is the question in `plan/goal.md` still open for at least one of its two topics? Weak spot it shows early: calling something new after a poor search.
+
+## Prediction
+Both topics are free.
+
+## Test
+Read every review our search kept on the two topics (43, listed in `work/first-looks/pool_two_topics.csv`), and search for newer ones.
+
+## Pass rule
+A review has taken a topic if it covers the topic and judges the proof study by study, unless most of our studies are newer than its search.
+- **Go:** at least one topic is free.
+- **Change:** one is taken; it is dropped.
+- **Stop:** both are taken.
+
+## Result
+Not run. First look, which doesn't count as the test:
+- "Agents that improve themselves" is taken: an audit of 114 studies, October 2026 (arXiv 2610.27610). It sat unread in our own search results until after the report was finished.
+- The nearest wide survey is arXiv 2612.11858 (344 studies on trust in coding agents). Of the arXiv papers we had read in full, it includes 2 of 52 on noticing and 3 of 84 on carrying on.
+- Of the 43 reviews, one has been read in full and two in part.
+
+## Decision
+None yet.
+
+## Next
+Checkpoint 2. This one comes first because it costs only reading and can end the paper.

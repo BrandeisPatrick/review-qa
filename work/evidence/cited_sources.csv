@@ -30,13 +30,14 @@ amazon,"Forecasting 1,543 product changes",Dec 2026,https://arxiv.org/abs/2612.0
 agentx,"AgentX, Kuaishou",Jun 2026,https://arxiv.org/abs/2606.26859,Notice,Kuaishou,Own,,part,Tables 5 and 8
 ahe,AHE-Beta,Nov 2026,https://arxiv.org/abs/2611.24924,Notice,Fudan University and others,Own,,full,"Section 4.2, Table 1"
 clar,SWE-Clar,Oct 2026,https://arxiv.org/abs/2610.31854,Notice,Upwork and universities,Stake,tested,full,"Table 2, section 3.3"
-vib,"ViBench 2.0, Replit",Nov 2026,https://arxiv.org/abs/2611.05620,Build,Replit,Stake,tested and judge,full,Table 1
+vib,"ViBench 2.0, Replit",Nov 2026,https://arxiv.org/abs/2611.05620,Build,Replit,Stake,tested and judge,full,"Tables 1, 2 and 7"
 pbp,ProgramBench Pro,Dec 2026,https://arxiv.org/abs/2612.33947,Build,"Tsinghua, Einsia.AI and others",Outside,tested,full,"Table 1, section 3.3.4"
 wsb,WebsiteBench,Dec 2026,https://arxiv.org/abs/2612.39766,Build,"Waterloo, British Columbia, Google and others",Stake,tested,full,"Table 2, section 6.3"
 z2r,Zero2Repo,Dec 2026,https://arxiv.org/abs/2609.38269,Build,"Gradient, McGill and others",Outside,tested,full,Tables 2 and 3
 vals,Vibe Code Bench 1-100 v1.1,Dec 2026,https://www.vals.ai/benchmarks/vcb-1-100-v1-1,Carry on,Vals AI,Stake,tested and judge,full,Results page
 journey,"SWE-Journey, Tencent",Oct 2026,https://arxiv.org/abs/2610.11559,Carry on,Tencent,Stake,tested,full,Table 2
 mstep,Multi-step SWE,Nov 2026,https://arxiv.org/abs/2611.07166,Carry on,Klavis AI,Stake,tested,full,"Table 5, section 3.3"
+audit,"Auditing the Product, Not the Recursion",Oct 2026,https://arxiv.org/abs/2610.27610,Reviews,"Stevens Institute of Technology, UMass Boston",Outside,,full,"Table 4, section 5.3"
 slopp,SlopCodeBench,May 2026,https://arxiv.org/abs/2603.24755,Carry on,"Wisconsin-Madison, MIT and others; grant from Snorkel AI",Outside,tested,full,Table 1
 a11y,Visual accessibility issues in AI developer tools,Aug 2026,https://arxiv.org/abs/2608.05116,Look,University of Texas at Arlington,Outside,,full,Section 3
 slop,"SlopCodeBench, October re-run",Oct 2026,https://github.com/humanlayer/advanced-context-engineering-for-coding-agents/blob/main/benchmarking-new-models-on-slop-code-bench.md,Carry on,HumanLayer re-run of a university test,Stake,tested,full,Update page

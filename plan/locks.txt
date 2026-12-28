@@ -1,0 +1,2 @@
+# Locked pages, one per line: <sha256> <path>. Lines are only added; for a new version the last line counts.
+# Nothing is locked yet: the owner has approved no goal and no pass rule.

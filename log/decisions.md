@@ -1,0 +1,11 @@
+# Decisions
+
+Newest last. Only add at the end, never edit.
+
+- 2026-12-28, about 05:00 UTC. **Owner:** no paper plan for now; a report on how far agents get, from finding a bug to carrying a product on. The first plan is parked.
+- 2026-12-28, 05:40 UTC. **Owner:** keep plan, instructions and progress in this repository so that any agent can take over. Launch nothing.
+- 2026-12-28, 06:00 UTC. **Owner:** checkpoints must be real research checkpoints, as in a lab, and defined case by case for this project.
+- 2026-12-28, 06:12 UTC. **Owner:** the shared framework for research repositories is approved: this layout, the drift rules in `AGENTS.md`, and a free check for locked pages. Launch and spend nothing until told to start.
+- 2026-12-28, 06:25 UTC. **Agent, proposal only:** the paper takes one topic instead of two; six checkpoints instead of eight; readers are found before the start. Reason: two fresh critics rejected the first version, mainly because its yardstick nearly decided the result in advance and because people came in too late.
+- 2026-12-28, 06:25 UTC. **Agent, proposal only:** 40 unread success claims are needed instead of 30. Reason: if 15 in 100 turn out not to fit, 30 claims leave too few to read, while 40 leave enough in 97 of 100 cases.
+- **Open, owner:** stay a report or go on to the narrow paper. No goal and no pass rule is approved.

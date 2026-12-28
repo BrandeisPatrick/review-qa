@@ -1,1 +1,1 @@
-Read AGENTS.md first, then PROGRESS.md.
+Read AGENTS.md first, then HANDOFF.md.

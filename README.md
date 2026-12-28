@@ -1,18 +1,15 @@
 # review-qa
 
-How far do AI agents get in software quality work, from finding a bug to carrying a whole product on, and what must a person still do?
+A literature study: how far do AI agents get in software quality work, from finding a bug to carrying a whole product on, and what must a person still do?
 
-**Status, 28 December 2026: the report is finished and with the owner, not public. Nothing is launched: no experiment, no paid run, no goal locked.**
+New here? Read [AGENTS.md](AGENTS.md), then [HANDOFF.md](HANDOFF.md). Those two are enough to take over.
 
-| Read this | To learn |
+| Folder or file | Holds |
 |---|---|
-| [PROGRESS.md](PROGRESS.md) | what is done, what is running, what comes next |
-| [PLAN.md](PLAN.md) | the question, the design, the open decisions |
-| [AGENTS.md](AGENTS.md) | how to work here; read it before you change anything |
-| [LOG.md](LOG.md) | what happened when, failures included |
-
-| Folder | Holds |
-|---|---|
-| [evidence/](evidence/) | every source with its reading status, and the sources the report cites |
-| [wide-search/](wide-search/) | the search behind the report: rules, scripts, 2,747 kept records |
-| [trial-search/](trial-search/) | an earlier, narrower trial search |
+| [HANDOFF.md](HANDOFF.md) | where we are, the next step, what not to do |
+| [AGENTS.md](AGENTS.md) | the rules, and what keeps the work from drifting |
+| [plan/](plan/) | `goal.md` (the question and its limits), `design.md` (how it would be done), `locks.txt` (locked pages) |
+| [checkpoints/](checkpoints/) | one page per checkpoint, 1 to 6 |
+| [log/](log/) | `journal.md`, `runs.md`, `decisions.md`; `old-notes/` keeps earlier pages as they were |
+| [work/](work/) | searches, scripts, source lists, first looks |
+| [paper/](paper/) | nothing yet |

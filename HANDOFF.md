@@ -1,0 +1,29 @@
+# Handoff
+
+28 December 2026, 06:30 UTC. Branch: `plan-prep`.
+
+## Where we are
+- The report on the wide question is finished and with the owner, on a private page. Two fresh reviewers backed it; one rival study was added afterwards. No person has checked its numbers.
+- Six checkpoints for a possible narrow review paper are written and **proposed**, not approved.
+- Nothing is locked, launched or spent.
+
+## Next step
+Wait for the owner. They decide whether this stays a report or becomes the narrow paper. If they choose the paper: they approve `plan/goal.md` and the pass rules in `checkpoints/` in their own words, and two readers agree to take part. Then lock those pages and start with `checkpoints/1-still-open.md`.
+
+## What not to do
+- Don't start any checkpoint, not even the free ones, and don't contact readers.
+- Don't put the report or anything about the owner's other projects here.
+- Don't push to `main`, open a pull request or rewrite history.
+
+## Traps
+- As the search stands, neither topic probably has enough studies (`checkpoints/3-enough-studies.md`). Say so before anyone gives time.
+- The search missed about half or more of the papers we knew. "We found no rival" is weak evidence until it is repaired; one rival sat unread in our own results.
+- arXiv's search service refused most requests, and ACM, IEEE, Scopus and Web of Science were not searched. A close review, PeerJ CS-3695, could not be opened.
+- Claude did all the reading. Digits were mostly copied well; meanings were often wrong.
+
+## What still runs
+Nothing. The hourly check is off. The lock check runs on each push and costs nothing.
+
+## Access, by name only
+- The report and the reading notes: private pages of the owner. Ask them.
+- GitHub: this repository. Hugging Face and Runpod: connected in the owner's setup, not used and not needed.

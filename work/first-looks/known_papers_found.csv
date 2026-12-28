@@ -1,0 +1,136 @@
+topic,title,arxiv,returned_by_search,kept,sorted_into_this_topic
+noticing,Can Vibe Coding Produce Accessible Websites: An Empirical Study on LLM Coding Agents and Skills,2611.29822,yes,yes,no
+noticing,sudo L7: Can Coding Agents Act Like Staff Engineers?,2611.30517,yes,yes,yes
+noticing,SWE-CoWork: Benchmarking Coding Agents as Digital Employees in Organizations,2611.20218,yes,yes,yes
+noticing,FDE-Gym: The Last Mile of AI Delivery,2610.22350,yes,yes,yes
+noticing,Coding Agents Are Guessing: Measuring Action-Boundary Violations in Underspecified DevOps Instructions (UnderSpecBench),2607.02294,yes,yes,yes
+noticing,Requirements After the First Edit: Mining Late Requirement Emergence and Rework in Real-World Coding-Agent Sessions,2609.03028,yes,yes,yes
+noticing,"Don't Guess, Just Ask: Evaluating Interactive Requirement Clarification for Repository-Level Software Development (ReqClarifyBench)",2610.13022,yes,yes,yes
+noticing,SWE-Interact: Reimagining SWE Benchmarks as User-Driven Long-Horizon Coding Sessions,2606.30573,yes,yes,yes
+noticing,ReqElicitGym: An Evaluation Environment for Interview Competence in Conversational Requirements Elicitation,2602.18306,yes,yes,yes
+noticing,Multi-task Self-Evolving Harnesses with the Agent as Its Own Optimizer,2609.38372,yes,yes,no
+noticing,How Do Coding-Agent Harnesses Self-Evolve? An Empirical Study of Retrospective Adaptation,2610.34938,yes,yes,no
+noticing,Ouroboros: A Self-Developing Frontier Coding Agent with Reviewed Core Evolution,2608.08311,yes,yes,no
+noticing,Agentic Harness Engineering Beta: Requirement-Centered Evolution of Agent Harnesses,2611.24924,yes,yes,yes
+noticing,GameXpert-Bench,2608.21833,yes,yes,no
+noticing,ProgramBench Pro: Can Coding Agents Rebuild Real-World GUI Applications?,2612.33947,yes,yes,no
+noticing,Data-Driven Persona-Conditioned Agents for A/B Test Simulation,2609.01038,no,no,no
+noticing,How Coding Agents Fail Their Users,2605.29442,no,no,no
+noticing,SWE-Journey,2610.11559,yes,no,no
+noticing,User-Guided Evolution: Making Users Co-Authors of Software Evolution (SELF),2611.37765,no,no,no
+noticing,Distorted Perspectives of LLM-Simulated Preferences: Can AI Mislead Design?,2605.18311,no,no,no
+noticing,Trustworthiness of Coding Agents: A Software Development Lifecycle-Oriented Survey,2612.11858,no,no,no
+noticing,Make no mistakes: Autonomous companies in the wild,2612.11474,no,no,no
+noticing,"SWE-RPG: A Unified Issue Resolution Benchmark for Requirement Clarification, Planning, and Code Generation for Coding Agents",2608.09072,yes,yes,yes
+noticing,SWE-Clar: Can Coding Agents Clarify Incomplete Client Requirements and Deliver Greenfield Software?,2610.31854,no,no,no
+noticing,A/B Agent: A Self-Evolving Agent for Strategy Iteration in Industrial A/B Testing,2608.04625,no,no,no
+noticing,Self-Evolving Recommendation System: End-To-End Autonomous Model Optimization With LLM Agents,2602.10226,no,no,no
+noticing,AI and Its Impact on Creativity and Diversity (LLM-Generated Product Ideas),2607.27553,no,no,no
+noticing,The Ideation-Execution Gap,2506.20803,no,no,no
+noticing,A Cognitive Framework for Idea Diversity in LLMs,2602.20408,no,no,no
+noticing,The Judge Knows When It Knows (Squoosh),2608.07517,yes,yes,no
+noticing,Squoosh Bench: Evaluating UX-1 on 318 Historical Website A/B Tests,2611.25200,no,no,no
+noticing,When Synthetic Users Fail: A Cross-Domain Benchmark of LLM-Simulated Human Survey Responses,2607.26348,no,no,no
+noticing,Transforming the Voice of the Customer: LLMs for Identifying Customer Needs,2503.01870,no,no,no
+noticing,LLM-Cure: LLM-based Competitor User Review Analysis for Feature Enhancement,2409.15724,no,no,no
+noticing,Getting Inspiration for Feature Elicitation: App Store- vs. LLM-based Approach,2408.17404,yes,yes,yes
+noticing,HindSight: Evaluating LLM-Generated Research Ideas via Future Impact,2603.15164,no,no,no
+noticing,HALO: Human-Grounded Granular Evaluation of Proactive Agents,2610.39086,no,no,no
+noticing,Omakase: proactive assistance with actionable suggestions for evolving scientific research projects,2604.08898,no,no,no
+noticing,Developer Interaction Patterns with Proactive AI,2601.10253,no,no,no
+noticing,"Turning Intent into Specifications: A Benchmark and an Interactive User-Assistant Agent (SpecBench, Buddy)",2606.20585,no,no,no
+noticing,InteractWeb-Bench: Can Multimodal Agent Escape Blind Execution in Interactive Website Generation?,2604.27419,yes,yes,yes
+noticing,Ambig-SWE,2502.13069,yes,yes,yes
+noticing,LLM-Based Discovery of Latent Requirements from Stakeholder Conversations (LENS),2606.25867,no,no,no
+noticing,LLMREI: automating requirements elicitation interviews,2507.02564,no,no,no
+noticing,Characterizing Visual Accessibility Issues in AI Developer Tools,2608.05116,yes,no,no
+noticing,TheBotCompany,2603.25928,no,no,no
+noticing,WebsiteBench,2612.39766,yes,yes,no
+noticing,SWE-Recreation: Benchmarking Coding Agents for Software Recreation,2611.26311,no,no,no
+noticing,ICAE-Bench,2607.21217,yes,yes,yes
+noticing,SWE-WebDevBench: Evaluating Coding Agent Application Platforms as Virtual Software Agencies,2605.04637,yes,yes,yes
+noticing,CodeClash: Benchmarking Goal-Oriented Software Engineering,2511.00839,no,no,no
+carrying on,"Automating Low-Risk Code Review at Meta: RADAR, Risk Calibration, and Review Efficiency",2605.30208,yes,yes,no
+carrying on,Scaling Engineering Judgment at Roblox: Building Safe Autonomy into AI Code Review,2612.17494,yes,yes,no
+carrying on,Level Up! AI-Driven Challenges and Adaptations to Code Review Practices,2611.18939,yes,yes,no
+carrying on,"Human oversight of agentic systems in practice: Examining the oversight work, challenges, and heuristics of developers using software agents",2606.05391,yes,yes,no
+carrying on,"Measuring an Autonomous Issue-to-Merge Pipeline in Production: Cost, Autonomy, and What the Instrumentation Missed",2612.01448,yes,yes,yes
+carrying on,"Pomona: Continuous Code Quality Improvement via Small, Agentic Pull Requests at Bloomberg",2606.06752,yes,yes,yes
+carrying on,Metrics-in-the-Loop: Complexity Feedback Reshapes Agent-Written Code,2611.23817,yes,yes,yes
+carrying on,Solving Tasks or Building Spaghetti Repositories? SpaghettiCodeBench: Benchmarking Repository Maintainability Beyond Task Completion,2612.25624,yes,yes,yes
+carrying on,"SRE-Marathon: A Continuous, Change-Driven Benchmark for Autonomous Site Reliability Agents",2609.33023,yes,yes,yes
+carrying on,Self-Induced Livelock in LLM Agent Harnesses,2612.29384,yes,yes,yes
+carrying on,Don't Blame the Large Language Model: How Agent Harness Evolution Shapes Coding Agent Quality,2607.03691,yes,yes,yes
+carrying on,When Are Parallel Subagents Effective for Coding? An Empirical Study on Repository Construction,2611.33893,yes,yes,yes
+carrying on,FDE-Gym: The Last Mile of AI Delivery,2610.22350,yes,yes,no
+carrying on,AgentLens: Production-Assessed Trajectory Reviews for Coding Agent Evaluation,2607.06624,no,no,no
+carrying on,"Same Runs, Different Winner: Step-Limit Leaderboards Can Pick the Wrong Coding Agent",2612.06816,yes,yes,no
+carrying on,Recursive self-improvement of AI research agents (AIDE2),2609.26457,yes,yes,yes
+carrying on,Harness Updating Is Not Harness Benefit: Disentangling Evolution Capabilities in Self-Evolving LLM Agents,2605.30621,yes,yes,yes
+carrying on,Ouroboros: A Self-Developing Frontier Coding Agent with Reviewed Core Evolution,2608.08311,yes,yes,yes
+carrying on,SWE-CI: Evaluating Agent Capabilities in Maintaining Codebases via Continuous Integration,2603.03823,yes,yes,yes
+carrying on,SWE-EVO: Benchmarking Coding Agents in Long-Horizon Software Evolution Scenarios,2512.18470,yes,yes,yes
+carrying on,RoadmapBench: Evaluating Long-Horizon Agentic Software Development Across Version Upgrades,2605.15846,yes,yes,yes
+carrying on,SWE Refactor Bench: Can Coding Agents Complete a Long-Horizon Whole-Repository Stack Migration?,2608.23564,yes,yes,yes
+carrying on,Update from Hell: Can Coding Agents Survive Hidden Breakage in Dependency Upgrades?,2608.30300,yes,yes,yes
+carrying on,StateTape: Action-Conditioned Evidence Lifecycle Modeling for Long-Horizon Coding Agents,2609.36319,yes,yes,yes
+carrying on,Agentic Harness Engineering Beta: Requirement-Centered Evolution of Agent Harnesses,2611.24924,yes,yes,yes
+carrying on,A Few Pages of Markdown: Committed AI Configuration and Lower Quality Cost after Coding-Agent Adoption,2608.25241,yes,yes,yes
+carrying on,"Does AI-Assisted Development Homogenize Software? An Empirical Study of Code Similarity, Quality, and Evolution",2610.24093,yes,yes,yes
+carrying on,SaaSBench,2605.17526,yes,yes,yes
+carrying on,GameXpert-Bench,2608.21833,yes,yes,no
+carrying on,StaminaBench,2606.19613,yes,yes,yes
+carrying on,ProgramBench Pro: Can Coding Agents Rebuild Real-World GUI Applications?,2612.33947,yes,yes,no
+carrying on,NL2Repo-Pro,2611.38050,yes,yes,no
+carrying on,OSWorld 2.0,2606.29537,yes,yes,no
+carrying on,OS-Omni: Benchmarking Generalist Computer-Using Agents on Long-Horizon Workflows Across Platforms,2611.34232,no,no,no
+carrying on,Odysseys: Benchmarking Web Agents on Realistic Long Horizon Tasks,2604.24964,no,no,no
+carrying on,SWE-Journey,2610.11559,yes,no,no
+carrying on,The Judge Knows When It Knows: Calibrated Abstention for LLM-Based A/B-Test Prediction,2608.07517,yes,yes,no
+carrying on,AI Codebase Maturity Model (ACMM),2604.09388,yes,yes,yes
+carrying on,"Loop Engineering: Building Blocks, Adoption, and Impact",2608.21884,no,no,no
+carrying on,A Survey of Software Engineering Agent Benchmarks,2611.3099,yes,no,no
+carrying on,User-Guided Evolution: Making Users Co-Authors of Software Evolution (SELF),2611.37765,no,no,no
+carrying on,Trustworthiness of Coding Agents: A Software Development Lifecycle-Oriented Survey,2612.11858,no,no,no
+carrying on,ViBench 2.0: A Benchmark for Long-Horizon Software Building,2611.05620,yes,yes,yes
+carrying on,SWE-Marathon: Can Agents Autonomously Complete Ultra-Long-Horizon Software Work?,2606.07682,yes,yes,yes
+carrying on,SlopCodeBench,2603.24755,yes,yes,yes
+carrying on,"3D GameDev Arena: Benchmarking Coding Agents That Plan, Build, and Playtest extreme Long-Horizon Browser Games",2611.24073,yes,yes,yes
+carrying on,Make no mistakes: Autonomous companies in the wild,2612.11474,no,no,no
+carrying on,To What Extent Does Agent-generated Code Require Maintenance? An Empirical Study,2605.06464,yes,yes,yes
+carrying on,A/B Agent: A Self-Evolving Agent for Strategy Iteration in Industrial A/B Testing,2608.04625,no,no,no
+carrying on,Self-Evolving Recommendation System: End-To-End Autonomous Model Optimization With LLM Agents,2602.10226,no,no,no
+carrying on,Values Shape What Self-Improving Coding Agents Build,2611.23067,yes,yes,yes
+carrying on,WebsiteBench: Can AI Agents Rebuild Websites Through Browser Exploration?,2612.39766,yes,yes,no
+carrying on,The Kitchen Loop: User-Spec-Driven Development for a Self-Evolving Codebase,2603.25697,yes,yes,yes
+carrying on,Built on Broken Assumptions (BOBA): Why Coding Agents Cannot Be Left Alone (BOBA-Bench),2611.02207,no,no,no
+carrying on,Self-Authored Verification Is Unreliable in Heuristic Self-Improving Agents (SEAL),2607.24300,no,no,no
+carrying on,SpecBench: Measuring Reward Hacking in Long-Horizon Coding Agents,2605.21384,yes,yes,no
+carrying on,SlopCodeBench: Benchmarking How Coding Agents Degrade Over Long-Horizon Iterative Tasks,2603.24755,yes,yes,yes
+carrying on,Quantifying Overclaiming Propensity in Frontier LLM Agents (OverclaimBench),2609.20812,no,no,no
+carrying on,Characterizing and Detecting Unfaithful Work Reports by Coding Agents,2611.25760,yes,yes,no
+carrying on,Opinion: Coding-Agent Benchmarks Should Match Their Users' Task Flows,2610.09633,yes,yes,no
+carrying on,TestJack: Should You Trust the Results in Coding Benchmarks?,2610.10619,yes,yes,no
+carrying on,What the Specification Did Not Say: Specification-Oracle Gaps in Test-Graded Coding-Agent Benchmarks,2610.30635,yes,yes,no
+carrying on,"From Code Review to Code Critique: Intent, Drift, and Spotlight for AI-Generated Diffs at Scale",2607.29516,yes,yes,no
+carrying on,Automating Feature Flag Cleanup at Scale with Multi-Agent LLM Systems: An Industrial Experience at DoorDash,2610.31351,yes,yes,yes
+carrying on,Who Finishes the Job? Follow-Up Fixes and Commit Authorship on AI Coding Agent Pull Requests,2609.26847,yes,yes,yes
+carrying on,Understanding the (In)Security of Vibe-Coded Applications,2606.23130,yes,no,no
+carrying on,What Are They Doing?! A Commit-Level Study of Hyperactive AI-Augmented Developers,2612.34896,yes,yes,yes
+carrying on,Mining Architectural Quality Under Agentic AI Adoption,2606.13298,no,no,no
+carrying on,Speed at the Cost of Quality (Cursor adoption),2511.04427,no,no,no
+carrying on,What Breaks When LLMs Code?,2605.30777,no,no,no
+carrying on,"Who Approved This? Coding Agents, Human Accounts, and Merge-Gate Evidence at a Fintech Startup",2610.28683,no,no,no
+carrying on,The Agent Incident Registry,2609.11030,no,no,no
+carrying on,Adoption and Impact of Command-Line AI Coding Agents (Microsoft),2607.01418,no,no,no
+carrying on,ViBench 2.0,2611.05620,yes,yes,yes
+carrying on,MirrorCode,2606.30182,yes,yes,yes
+carrying on,Multi-step SWE,2611.07166,yes,yes,yes
+carrying on,BOBA-Bench,2611.02207,no,no,no
+carrying on,FeatureArc,2610.37434,no,no,no
+carrying on,ProductWebBench: Evaluating Website Continuity Beyond Task Completion,2610.31118,yes,yes,yes
+carrying on,LoopsBench,2608.00267,yes,yes,yes
+carrying on,TheBotCompany,2603.25928,no,no,no
+carrying on,WebsiteBench,2612.39766,yes,yes,no
+carrying on,CodeClash: Benchmarking Goal-Oriented Software Engineering,2511.00839,no,no,no
+carrying on,EvoWeb,2610.16402,yes,yes,yes

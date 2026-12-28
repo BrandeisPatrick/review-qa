@@ -1,41 +1,40 @@
-# Instructions for any agent that picks this up
+# Rules for any agent that works here
 
-Read in this order: this file, `PROGRESS.md`, `PLAN.md`. That is enough to start.
+Read this, then `HANDOFF.md`, then `plan/goal.md`. Each fact stands in one place only: link to it, don't copy it.
 
-## What this is
-A literature study. It answers: how good are AI agents at each step of software quality work, and what must a person still do? The output is a report for the owner. It may become a review paper later. No goal has been approved, so there is no `GOAL.md`.
-
-## What you may do without asking
-- Read, search and take notes.
-- Correct or extend the report, the source lists and these files.
-- Commit to the branch `plan-prep` and push it.
+## Drift rules
+1. Only the owner changes the question, a pass rule, the data that counts, or the budget.
+2. If the work needs such a change: stop and ask. After the owner's yes, copy the old page to `plan/old/` with its version number, write the new version, and add a line to `log/decisions.md`.
+3. Results seen before a goal change are only hints. They can't confirm the new goal.
+4. Reread `plan/goal.md` before each checkpoint.
+5. At each checkpoint a fresh agent sees only `plan/goal.md` and that checkpoint's page with its result. It answers: does this still answer the question? Was a question, rule, data set or budget changed on the way? Then it writes go, change or stop. The agent that did the work never judges it.
+6. After each checkpoint a fresh agent takes over from this repository alone. If it can't, the handoff is repaired before anything else.
+7. Once the owner approves a page, lock it: run `python3 .github/check_locks.py lock <page>` and commit the line it adds to `plan/locks.txt`. On checkpoint pages only the part above "Result" is locked.
+8. The check runs free on every push and flags edits to locked pages and to old log entries. It flags, it can't prevent, and it can't tell who wrote an acceptance. A flag is cleared only by the owner's yes, noted at the end of `log/decisions.md` as `ACCEPTED BY OWNER <commit>`.
 
 ## Ask the owner first, each time
-- Any experiment, test run, model run or paid call. Nothing may be launched yet.
-- Spending or renting anything.
-- Publishing: the report, a paper, a data set, a model, or any upload of a manuscript.
+- Any experiment, test run, model run or paid call; spending or renting anything.
+- Publishing a report, paper, data set or model; uploading a manuscript.
 - Pushing to `main`, opening or merging a pull request.
 - Contacting people, opening accounts, accepting terms, deleting what can't be made again.
-- Locking a goal. Only the owner approves or changes it, in their own words, and it then goes into `GOAL.md`.
+
+Reading, searching, taking notes and correcting mistakes need no yes. Commit to the branch named in `HANDOFF.md` and push it. Never rewrite history.
 
 ## Rules for the evidence
-1. Quote a number only from text you have read, never from an abstract or a summary. Note the table or section.
-2. For each number, look for the paper's own caveat, its control and any result that points the other way. Most errors found so far were right digits with a wrong meaning.
+1. Quote a number only from text you have read, never from an abstract or summary. Note the table or section.
+2. For each number, look for the paper's own caveat, its control, and any result that points the other way. Most errors so far were right digits with a wrong meaning.
 3. Never compare numbers across different tests. Compare only inside one study.
 4. Mark who stands behind each study: **Outside** (they neither made nor sell what they score), **Stake** (an author's company sells AI models, coding agents or tests of them), **Own** (they score their own tool, method or company).
-5. Mark old models as old. State which model and which month.
+5. State which model and which month. Mark old models as old.
 6. Claude did the search and the reading, and Claude is among the agents studied. Say so wherever results are shown, and don't let Claude alone judge Claude.
 7. If a site refuses you, stop and log it. Don't work around it. Don't pretend to be a browser.
-8. Report failures and slips in `LOG.md`.
+8. Report failures and slips in `log/journal.md`.
 
-## Reviews
-Before the owner sees a result, two fresh reviewers check it: one as a product builder, one as a researcher. They get the question and the work, not your opinion. Fix what is valid, say why you rejected the rest, and let them look again.
+## Before the owner sees a result
+Two fresh reviewers check it. They get the question and the work, not your opinion. Fix what is valid, say why you rejected the rest, and let them look again.
 
 ## Privacy
-This repository is public. Keep out: passwords and keys, the owner's personal details, their answers and ratings, their other projects, private notes, and the report itself until the owner agrees to publish it. The reading notes and the report are in the owner's private pages; ask them for access.
+This repository is public. Keep out: passwords and keys, the owner's personal details, answers and ratings, their other projects, private notes, and the report until the owner agrees to publish it.
 
 ## When you finish a step
-Update `PROGRESS.md`, add one dated line to `LOG.md` (UTC), commit and push. This machine can be wiped at any time.
-
-## Tools
-Python 3 only. In `wide-search/scripts/`: `strings.py` (search words), `openalex_run.py` and `arxiv_run.py` (fetch), `merge.py` (remove doubles), `split.py` (lists for title screening), `stage2.py` (lists for abstract screening), `stage3.py` (counts). They were run in a flat temporary folder, so paths need changing.
+Add one dated line (UTC) at the end of `log/journal.md`, update `HANDOFF.md`, commit and push. The machine can be wiped at any time. Pages in `log/` only grow at the end.
