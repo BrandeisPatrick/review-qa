@@ -25,3 +25,5 @@
 - Free copies: an open index lists a legal free copy for 20 of the 26 kept trial papers, not only the 6 on arXiv.
 - Tried on the 20 studies read so far, the new rule gives no job a verdict.
 - 02:48 UTC. Second review round started.
+
+- 02:54 UTC. Rounds two and three: both critics again said "back after fixes". Main points: my trial of the new rule broke the rule in agents' favour (corrected; still no job gets a verdict); makers' tests could still decide a verdict; users score 100% by definition when their own findings are the list; the early stop is likely and page one had to say so; three of the four false-alarm studies ran on Claude models. All fixed. Final check started.
