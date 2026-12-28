@@ -12,3 +12,6 @@
 - 01:50 Eleven bug-finding benchmarks read. None has a human-tester arm or an ordinary tool as a rival.
 - 01:50 The SBC mapping study was opened through the conference's own site and read in full.
 - 01:51 PeerJ CS-3695, the nearest review on functional GUI testing, is still unread: the site refuses automated access.
+
+- 02:27 UTC. Trial search finished. 3,492 records to screen after duplicates and non-papers; 26 of a random 150 kept. A narrow rule (found, missed or false reports against a list, people or a tool) would leave about 116 (50 to 265). That rule was written after seeing the sample, so it is a guess until fixed. The first string found 13 of 16 known papers; the second, not tuned on them, 75 of 99 further known papers; the last, tuned on both, 106 of 115.
+- Slip: two arXiv jobs overlapped for a few minutes, against that site's one-at-a-time rule. Stopped; no data affected.

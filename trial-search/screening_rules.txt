@@ -1,0 +1,32 @@
+DRAFT SCREENING RULES for title + abstract. Written 2026-12-28 before the sample was drawn or seen.
+Seed for the sample: 20261228. Second-pass order seed: 771.
+
+KEEP (code I) if ALL hold, as far as title and abstract show:
+ 1. Empirical: the authors ran something and report a result.
+ 2. An LLM-based agent or model (LLM, vision-language, multimodal, computer-use) tests, inspects or judges a user interface
+    (web, mobile, desktop, game or similar), or plays a user in order to evaluate that interface.
+ 3. The outcome is set against a truth list (known, planted or confirmed problems), people, or another tool or method.
+ 4. Dated 2023 or later.
+UNCLEAR (code U): 2 looks true but 1 or 3 cannot be told, or there is no abstract and the title fits. U goes to full text.
+Kept at this stage = I + U.
+
+LEAVE OUT, first reason that fits:
+ O1 question answering
+ O2 the AI agent or AI system is the thing being tested (agent task benchmarks, agent safety, chatbots evaluated by people)
+ O3 tests from code only (unit, API, compiler), or bug finding or repair in code without the interface
+ O4 no empirical result (vision, proposal, tutorial, tool announcement without evaluation)
+ O5 before 2023
+ O6 no LLM-based model does the testing or judging (e.g. classic ML, scripted tools)
+ O7 other topic (LLM app built and then evaluated by people; interface or code generation; app review mining; security scanning; user
+    simulation for dialogue or recommendation; medicine, education)
+ O8 not a paper (data set, software, slides, news, front matter)
+ R  review or other secondary study on the topic: not kept as evidence, put aside for related work
+
+Rulings fixed in advance
+ - Writing or repairing GUI test scripts with an LLM and running them on an app: counts as 2.
+ - Reproducing bug reports on the running app: counts as 2.
+ - Accessibility and dark-pattern detection on interfaces by an LLM: counts as 2.
+ - GUI agents that only complete user tasks: O2. Generic simulated people not looking at an interface: O7.
+ - A model trained to predict user behaviour or preference on interfaces: counts as 2 if LLM-based.
+ - Not in English and no English abstract: judge on what is given; if impossible, U.
+2026-12-28T02:00:55Z
