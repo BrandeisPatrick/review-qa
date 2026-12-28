@@ -3,7 +3,7 @@
 **Status: proposed.** Needs: both readers, and the third person.
 
 ## Question
-Of the papers that claim success, how many show full proof (`plan/goal.md`)? Weak spot it shows: having made up our mind beforehand.
+Of the papers that claim success, how many show full proof (`plan/GOAL.md`)? Weak spot it shows: having made up our mind beforehand.
 
 ## Prediction
 At most 9 of 30.

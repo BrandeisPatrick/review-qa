@@ -3,7 +3,7 @@
 **Status: proposed.** Needs: agent only, reading only.
 
 ## Question
-Is the question in `plan/goal.md` still open for at least one of its two topics? Weak spot it shows early: calling something new after a poor search.
+Is the question in `plan/GOAL.md` still open for at least one of its two topics? Weak spot it shows early: calling something new after a poor search.
 
 ## Prediction
 Both topics are free.

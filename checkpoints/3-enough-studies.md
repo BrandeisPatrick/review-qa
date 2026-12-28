@@ -9,7 +9,7 @@ Does at least one topic have enough unread success claims, and does our search f
 As the search stands, neither topic has 40. After the repair, at least one has.
 
 ## Test
-1. Repair the search with the known papers it missed. Then sort all kept records again by the words in `plan/goal.md`. What is left for a topic is its final list. Reviews that the repaired search adds go through the rule of checkpoint 1 before a topic is chosen.
+1. Repair the search with the known papers it missed. Then sort all kept records again by the words in `plan/GOAL.md`. What is left for a topic is its final list. Reviews that the repaired search adds go through the rule of checkpoint 1 before a topic is chosen.
 2. Test it once, on 40 fresh papers per topic, collected from 2026 conference lists and citation links by a helper who never saw the search words. If fewer exist, use the same shares, rounded up, but never fewer than 20 papers. "Fresh" means: not in `work/first-looks/known_papers_found.csv`; being in our list is no reason to leave a paper out. "Found" means: in our final list for that topic.
 3. Count every unread success claim in the final list; no sampling.
 

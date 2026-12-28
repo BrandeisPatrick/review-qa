@@ -34,7 +34,7 @@ The paper takes one of the two. Checkpoint 3 decides which.
 Researchers: a journal or conference that takes reviews. arXiv takes a review only after a journal or conference has accepted it.
 
 ## Budget
-Approved so far: nothing. The plan needs no paid machines or paid calls. It needs people's time, see `design.md`.
+Approved so far: nothing. The plan needs no paid machines or paid calls. It needs people's time, see `DESIGN.md`.
 
 ## What ends it
 A "stop" for both topics at checkpoints 1 to 3, a "stop" at a later one, or no two readers. It then stays a report.

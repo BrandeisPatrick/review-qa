@@ -1,13 +1,15 @@
 # Rules for any agent that works here
 
-Read this, then `HANDOFF.md`, then `plan/goal.md`. Each fact stands in one place only: link to it, don't copy it.
+Read this, then `HANDOFF.md`, `plan/GOAL.md` and the page of the checkpoint you work on. Each fact stands in one place only: link to it, don't copy it.
+
+The owner's research skill, `.claude/skills/research/SKILL.md`, says how a project runs from idea to paper. Follow it. It asks for private repositories by default; the owner chose to make this one public.
 
 ## Drift rules
 1. Only the owner changes the question, the words that define it, a pass rule, the data that counts, or the budget.
-2. If the work needs such a change: stop and ask. After the owner's yes, copy the old page to `plan/old/` with its version number, write the new version, and add a line to `log/decisions.md`.
+2. If the work needs such a change: stop and ask. On a yes, keep the old page beside the new one with its version number, for example `plan/GOAL-v1.md`, and add a line to `log/decisions.md`. On a no, go back to the old one. Steps and tools may change without a yes, with the reason in `log/decisions.md`.
 3. Results seen before a goal change are only hints. They can't confirm the new goal.
-4. Reread `plan/goal.md` before each checkpoint.
-5. At each checkpoint a fresh agent sees only `plan/goal.md` and that checkpoint's page with its result. It answers: does this still answer the question? Was a question, rule, data set or budget changed on the way? Then it writes go, change or stop. The agent that did the work never judges it. Because the judge sees nothing else, the result must state every earlier change that affects it, such as a dropped question.
+4. Reread `plan/GOAL.md` before each checkpoint.
+5. At each checkpoint a fresh agent sees only `plan/GOAL.md` and that checkpoint's page with its result. It answers: does this still answer the question? Was a question, rule, data set or budget changed on the way? Then it writes go, change or stop. The agent that did the work never judges it. Because the judge sees nothing else, the result must state every earlier change that affects it, such as a dropped question.
 6. After each checkpoint a fresh agent takes over from this repository alone. If it can't, the handoff is repaired before anything else.
 7. Once the owner approves a page, lock it: run `python3 .github/check_locks.py lock <page>` and commit the line it adds to `plan/locks.txt`. On checkpoint pages only the part above "Result" is locked.
 8. The check runs free on every push and flags edits to locked pages and to old log entries. It flags, it can't prevent, and it can't tell who wrote an acceptance. A flag is cleared only by the owner's yes, noted at the end of `log/decisions.md` on a line of its own that starts with `ACCEPTED BY OWNER <commit>`.
@@ -35,6 +37,9 @@ Two fresh reviewers check it. They get the question and the work, not your opini
 
 ## Privacy
 This repository is public. Keep out: passwords and keys, the owner's personal details, answers and ratings, their other projects, private notes, and the report until the owner agrees to publish it.
+
+## Layout
+Every research repository of the owner has the same layout, shown in the skill. No folders inside `plan/`, `checkpoints/`, `log/` or `paper/`. Old drafts are deleted, not kept beside the current page; the git history has them.
 
 ## When you finish a step
 Add one dated line (UTC) at the end of `log/journal.md`, update `HANDOFF.md`, commit and push. The machine can be wiped at any time. Pages in `log/` only grow at the end.

@@ -3,13 +3,13 @@
 **Status: proposed.** Needs: agent only, reading only.
 
 ## Question
-Do the proof questions in `plan/goal.md` separate strong studies from weak ones? Weak spot it shows early: an unfair yardstick that decides the result in advance. Three questions met by 60% of studies each, independently, would leave only 22% passing all three.
+Do the proof questions in `plan/GOAL.md` separate strong studies from weak ones? Weak spot it shows early: an unfair yardstick that decides the result in advance. Three questions met by 60% of studies each, independently, would leave only 22% passing all three.
 
 ## Prediction
 Some known studies pass all three questions, most don't.
 
 ## Test
-For each topic, take the studies marked "Read in full" in `work/evidence/all_sources.csv` (step 5 is noticing, step 7 carrying on). Leave out reviews and those that aren't relevant by `plan/goal.md`. Shuffle the rest with seed 20261228, take the first 20 and answer the three questions. If fewer than 20 are left, ask the owner.
+For each topic, take the studies marked "Read in full" in `work/evidence/all_sources.csv` (step 5 is noticing, step 7 carrying on). Leave out reviews and those that aren't relevant by `plan/GOAL.md`. Shuffle the rest with seed 20261228, take the first 20 and answer the three questions. If fewer than 20 are left, ask the owner.
 
 ## Pass rule
 Each topic is judged alone. Look at "stop" first.

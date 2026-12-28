@@ -1,14 +1,14 @@
 # Handoff
 
-28 December 2026, 20:46 UTC. Branch: `plan-prep`.
+28 December 2026, 20:54 UTC. Branch: `plan-prep`, which is also the default branch.
 
 ## Where we are
 - The report (how far agents get, from finding a bug to carrying a product on) is finished and with the owner, on a private page. Two fresh reviewers backed it; one rival study was added afterwards. No person has checked its numbers.
 - Six checkpoints for a possible narrow review paper are written and **proposed**, not approved.
-- Nothing is locked, launched or spent.
+- Nothing is locked, launched or spent. The repository is public, by the owner's choice.
 
 ## Next step
-Wait for the owner, who reviews the research decisions of 28 December again (see the end of `log/decisions.md`). They decide whether this stays a report or becomes the narrow paper. If they choose the paper: they approve `plan/goal.md`, `plan/design.md` and the pass rules in `checkpoints/` in their own words, and two readers agree to take part. Then change "draft" and "proposed" to "approved", lock those pages and start with `checkpoints/1-still-open.md`.
+Wait for the owner, who reviews the research decisions of 28 December again (see the end of `log/decisions.md`). They decide whether this stays a report or becomes the narrow paper. If they choose the paper: they approve `plan/GOAL.md`, `plan/DESIGN.md` and the pass rules in `checkpoints/` in their own words, and two readers agree to take part. Then change "draft" and "proposed" to "approved", lock those pages and start with `checkpoints/1-still-open.md`.
 
 ## What not to do
 - Don't start any checkpoint, not even the free ones, and don't contact readers.
